@@ -1,0 +1,33 @@
+{
+  "character_id": "ybot",
+  "display_name": "Y-Bot",
+  "adapter": "mixamo_bot",
+  "file": "/mnt/HDD/Animation Workflow/Blender/Characters/Y-Bot/Y Bot.fbx",
+  "height": 1.8,
+  "roles": {
+    "pelvis": "mixamorig:Hips",
+    "neck": "mixamorig:Neck",
+    "head": "mixamorig:Head",
+    "left_shoulder": "mixamorig:LeftShoulder",
+    "left_upper_arm": "mixamorig:LeftArm",
+    "left_forearm": "mixamorig:LeftForeArm",
+    "left_hand": "mixamorig:LeftHand",
+    "left_thigh": "mixamorig:LeftUpLeg",
+    "left_shin": "mixamorig:LeftLeg",
+    "left_foot": "mixamorig:LeftFoot",
+    "left_toes": "mixamorig:LeftToeBase",
+    "right_shoulder": "mixamorig:RightShoulder",
+    "right_upper_arm": "mixamorig:RightArm",
+    "right_forearm": "mixamorig:RightForeArm",
+    "right_hand": "mixamorig:RightHand",
+    "right_thigh": "mixamorig:RightUpLeg",
+    "right_shin": "mixamorig:RightLeg",
+    "right_foot": "mixamorig:RightFoot",
+    "right_toes": "mixamorig:RightToeBase",
+    "spine": [
+      "mixamorig:Spine",
+      "mixamorig:Spine1",
+      "mixamorig:Spine2"
+    ]
+  }
+}
