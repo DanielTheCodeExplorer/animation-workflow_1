@@ -1,0 +1,53 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Blender: Check connection",
+            "type": "process",
+            "command": "python3",
+            "args": ["${workspaceFolder}/MCP/connection.py"],
+            "options": {"cwd": "${workspaceFolder}"},
+            "problemMatcher": []
+        },
+        {
+            "label": "Blender: Run current Python file",
+            "type": "process",
+            "command": "python3",
+            "args": ["${workspaceFolder}/MCP/run.py", "${file}"],
+            "options": {"cwd": "${workspaceFolder}"},
+            "problemMatcher": []
+        },
+        {
+            "label": "Blender: Save project",
+            "type": "process",
+            "command": "python3",
+            "args": ["${workspaceFolder}/MCP/save.py"],
+            "options": {"cwd": "${workspaceFolder}"},
+            "problemMatcher": []
+        },
+        {
+            "label": "Blender: Save project as",
+            "type": "process",
+            "command": "python3",
+            "args": ["${workspaceFolder}/MCP/save.py", "${input:blendPath}"],
+            "options": {"cwd": "${workspaceFolder}"},
+            "problemMatcher": []
+        },
+        {
+            "label": "Blender: List enabled add-ons",
+            "type": "process",
+            "command": "python3",
+            "args": ["${workspaceFolder}/MCP/connection.py", "--addons"],
+            "options": {"cwd": "${workspaceFolder}"},
+            "problemMatcher": []
+        }
+    ],
+    "inputs": [
+        {
+            "id": "blendPath",
+            "type": "promptString",
+            "description": "Save Blender project to (.blend path)",
+            "default": "animation/my_project.blend"
+        }
+    ]
+}

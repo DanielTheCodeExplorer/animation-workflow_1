@@ -1,0 +1,16 @@
+[
+  {
+    "name": "hunyuan-female",
+    "mesh": "../../assets/generated/female.glb",
+    "height": 1.9,
+    "skeleton": "standing",
+    "output": "../../characters/hunyuan_female/hunyuan-female.blend"
+  },
+  {
+    "name": "hunyuan-male",
+    "mesh": "../../assets/generated/male.glb",
+    "height": 1.9,
+    "skeleton": "standing",
+    "output": "../../characters/hunyuan_male/hunyuan-male.blend"
+  }
+]
