@@ -1,0 +1,32 @@
+"""Place the library character in the base scene, or refresh an existing link."""
+
+import json
+from pathlib import Path
+import sys
+
+import bpy
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parents[1]))
+try:
+    from scenes.base_scene.base_scene import setup_scene
+    from scripts.load_character import load_character
+finally:
+    sys.path.pop(0)
+
+
+def main():
+    if bpy.data.filepath and Path(bpy.data.filepath).resolve() != HERE/'animation_2.blend':
+        raise ValueError('Open Animation 2 before running its script')
+    if any(flag in sys.argv for flag in ('--save-shape', '--fit-bones', '--rig-body')):
+        raise ValueError('Use scripts/shape_body.py in the character library file')
+    config = json.loads((HERE/'metadata/animation_2.json').read_text())
+    refs = HERE/'metadata'/config['asset_references']
+    character = json.loads(refs.read_text())['assets'][config['character']]
+    if not bpy.context.scene.get('base_scene_initialized'):
+        setup_scene()
+    return load_character(refs.parent/character['metadata'], config['location'])
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "asset_id": "walk",
+  "name": "X-Bot walk",
+  "description": "Mixamo walk-in-place cycle",
+  "model_file": "/mnt/HDD/Animation Workflow/Asset Library/actions/walk/walk.fbx",
+  "format": "FBX",
+  "rig": {
+    "has_skeleton": true,
+    "bones": 65,
+    "has_animations": true
+  },
+  "animation": {
+    "fps": 30,
+    "start": 1,
+    "end": 32
+  },
+  "source_directory": "/mnt/HDD/Animation Workflow/Blender/Animations/Mixamo animations/",
+  "original_filename": "Walking.fbx",
+  "preview": {
+    "type": "source model clay render"
+  },
+  "limitations": [
+    "Animations need retargeting when rest poses or proportions differ."
+  ]
+}

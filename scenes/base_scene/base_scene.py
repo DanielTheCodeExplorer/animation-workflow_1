@@ -21,13 +21,20 @@ LIGHT_SIZE = 4
 
 def get_or_create_object(scene, name, object_type):
     """Reuse the named object so rerunning never adds duplicate setup objects."""
+    owner = bpy.data.objects.get(name)
+    if owner is not None and owner.users_scene and name not in scene.objects:
+        name = scene.name + '.' + name
     obj = scene.objects.get(name)
     if obj is not None:
         if obj.type != object_type:
             raise ValueError(f'{name} must be a {object_type}, but is a {obj.type}')
         return obj
-    if bpy.data.objects.get(name) is not None:
-        raise ValueError(f'{name} belongs to another scene; choose a different name')
+    existing = bpy.data.objects.get(name)
+    if existing is not None:
+        if existing.users_scene or existing.type != object_type:
+            raise ValueError(f'{name} belongs to another scene or has the wrong type')
+        scene.collection.objects.link(existing)
+        return existing
     data = (bpy.data.cameras.new(name) if object_type == 'CAMERA'
             else bpy.data.lights.new(name, type='AREA'))
     obj = bpy.data.objects.new(name, data)

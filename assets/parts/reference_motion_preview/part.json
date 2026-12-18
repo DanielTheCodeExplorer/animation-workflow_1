@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "asset_id": "reference_motion_preview",
+  "name": "Motion Preview",
+  "type": "image",
+  "image_file": "/mnt/HDD/Animation Workflow/Asset Library/images/motion_preview/motion_preview.png",
+  "preview_file": "part.png",
+  "description": "Previous character comparison preview",
+  "default_settings": {
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  }
+}

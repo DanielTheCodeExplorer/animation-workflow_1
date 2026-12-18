@@ -1,0 +1,417 @@
+stage,mesh,control,limit,value,driven,metric,change_pct_height,arm_contacts_added,issues,moved,peak,opposite,shortest,longest,severe
+before,female_body,Shape - Head width,min,-0.25,False,width,-2.921002,0,,5854,0.030604,0,0.75,1.1388,0
+before,female_hair fitted,Shape - Head width,min,-0.25,True,width,-4.577604,,,18290,0.045696,0,0.75,1.0,0
+before,female_wrap_top fitted,Shape - Head width,min,-0.25,True,width,-0.246264,,,5482,0.008657,0,0.8046,1.1078,0
+before,female_body,Shape - Head width,max,0.25,False,width,2.921002,0,,5854,0.030604,0,0.8776,1.3278,0
+before,female_hair fitted,Shape - Head width,max,0.25,True,width,4.577603,,,18290,0.045695,0,1.0,1.25,0
+before,female_wrap_top fitted,Shape - Head width,max,0.25,True,width,0.712957,,,5482,0.008657,0,0.9141,1.2111,0
+before,female_body,Shape - Head depth,min,-0.25,False,depth,-3.323202,0,,5853,0.041514,0,0.75,1.2554,0
+before,female_hair fitted,Shape - Head depth,min,-0.25,True,depth,-4.890887,,,18290,0.059191,0,0.75,1.0,0
+before,female_wrap_top fitted,Shape - Head depth,min,-0.25,True,depth,-0.35704,,,5460,0.019774,0,0.7127,1.2029,0
+before,female_body,Shape - Head depth,max,0.25,False,depth,3.323201,0,,5853,0.041514,0,0.7862,1.6183,0
+before,female_hair fitted,Shape - Head depth,max,0.25,True,depth,4.890886,,,18290,0.059191,0,1.0,1.25,0
+before,female_wrap_top fitted,Shape - Head depth,max,0.25,True,depth,0.974066,,,5460,0.019774,0,0.8594,1.3322,0
+before,female_body,Shape - Head height,min,-0.25,False,vertical travel,-3.499996,0,,5854,0.069538,0,0.7098,1.6772,0
+before,female_hair fitted,Shape - Head height,min,-0.25,True,vertical travel,-4.537834,,,18290,0.086219,0,0.7499,1.0,0
+before,female_wrap_top fitted,Shape - Head height,min,-0.25,True,vertical travel,0.133552,,,5512,0.002537,0,0.9029,1.0936,0
+before,female_body,Shape - Head height,max,0.25,False,vertical travel,3.500005,0,edge distortion,5854,0.069538,0,0.3279,1.2904,2
+before,female_hair fitted,Shape - Head height,max,0.25,True,vertical travel,4.537834,,,18290,0.086219,0,1.0,1.2501,0
+before,female_wrap_top fitted,Shape - Head height,max,0.25,True,vertical travel,-0.133552,,,5513,0.002537,0,0.9064,1.0982,0
+before,female_body,Shape - Shoulder width,min,-0.25,False,width,-5.0,469,"edge distortion, arm contact",18586,0.04967,0,0.0013,4.7386,340
+before,female_wrap_top fitted,Shape - Shoulder width,min,-0.25,True,width,-3.799925,,,83627,0.037823,0,0.748,1.1125,0
+before,female_body,Shape - Shoulder width,max,0.25,False,width,4.999998,0,edge distortion,18586,0.04967,0,0.6491,6.2556,243
+before,female_wrap_top fitted,Shape - Shoulder width,max,0.25,True,width,3.839018,,,83627,0.037823,0,0.9109,1.2648,0
+before,female_body,Shape - Shoulder slope,min,-0.25,False,vertical travel,-1.875003,0,edge distortion,14392,0.037253,0,0.2675,8.3039,15
+before,female_wrap_top fitted,Shape - Shoulder slope,min,-0.25,True,vertical travel,-1.438022,,,42774,0.027322,0,0.7179,1.3503,0
+before,female_body,Shape - Shoulder slope,max,0.25,False,vertical travel,1.875006,0,edge distortion,14392,0.037253,0,0.163,6.7405,20
+before,female_wrap_top fitted,Shape - Shoulder slope,max,0.25,True,vertical travel,1.438034,,,42762,0.027323,0,0.6511,1.3069,0
+before,female_body,Shape - Chest width,min,-0.25,False,width,-3.268343,0,edge distortion,9621,0.035581,0,0.5677,15.2552,93
+before,female_trousers fitted,Shape - Chest width,min,-0.25,True,width,-0.006083,,,1465,0.001577,0,0.9709,1.0336,0
+before,female_wrap_top fitted,Shape - Chest width,min,-0.25,True,width,-4.219734,,,110794,0.041975,0,0.7487,1.0943,0
+before,female_body,Shape - Chest width,max,0.25,False,width,3.268343,0,edge distortion,9621,0.035581,0,0.014,13.4195,444
+before,female_trousers fitted,Shape - Chest width,max,0.25,True,width,0.006083,,,1465,0.001577,0,0.9694,1.031,0
+before,female_wrap_top fitted,Shape - Chest width,max,0.25,True,width,4.351438,,,110794,0.041975,0,0.9203,1.2599,0
+before,female_body,Shape - Chest depth,min,-0.25,False,depth,-2.928562,0,edge distortion,9621,0.036165,0,0.7017,10.5632,2
+before,female_trousers fitted,Shape - Chest depth,min,-0.25,True,depth,-0.004846,,,1469,0.001445,0,0.9836,1.0383,0
+before,female_wrap_top fitted,Shape - Chest depth,min,-0.25,True,depth,-3.421208,,,110780,0.039521,0,0.75,1.0932,0
+before,female_body,Shape - Chest depth,max,0.25,False,depth,2.959923,0,edge distortion,9621,0.036165,0,0.6778,9.7744,3
+before,female_trousers fitted,Shape - Chest depth,max,0.25,True,depth,0.004846,,,1469,0.001445,0,0.9645,1.0165,0
+before,female_wrap_top fitted,Shape - Chest depth,max,0.25,True,depth,3.442731,,,110780,0.039521,0,0.9278,1.25,0
+before,female_body,Shape - Waist width,min,-0.25,False,width,-3.73782,0,edge distortion,9165,0.037751,0,0.6883,5.8371,3
+before,female_trousers fitted,Shape - Waist width,min,-0.25,True,width,-4.067954,,,21497,0.041461,0,0.7501,1.1538,0
+before,female_wrap_top fitted,Shape - Waist width,min,-0.25,True,width,-4.824007,,,80763,0.048912,0,0.7363,1.1847,0
+before,female_body,Shape - Waist width,max,0.25,False,width,3.73782,0,edge distortion,9165,0.037751,0,0.871,5.8371,3
+before,female_trousers fitted,Shape - Waist width,max,0.25,True,width,4.093554,,,21497,0.041461,0,0.8759,1.2499,0
+before,female_wrap_top fitted,Shape - Waist width,max,0.25,True,width,4.824006,,,80763,0.048912,0,0.8887,1.2966,0
+before,female_body,Shape - Waist depth,min,-0.25,False,depth,-2.732526,0,edge distortion,9167,0.037165,0,0.2332,6.165,3
+before,female_trousers fitted,Shape - Waist depth,min,-0.25,True,depth,-3.071618,,,21569,0.039833,0,0.75,1.0992,0
+before,female_wrap_top fitted,Shape - Waist depth,min,-0.25,True,depth,-3.710435,,,80627,0.042277,0,0.75,1.1865,0
+before,female_body,Shape - Waist depth,max,0.25,False,depth,2.734348,0,edge distortion,9167,0.037165,0,0.8709,7.4033,2
+before,female_trousers fitted,Shape - Waist depth,max,0.25,True,depth,3.181338,,,21569,0.039833,0,0.935,1.25,0
+before,female_wrap_top fitted,Shape - Waist depth,max,0.25,True,depth,3.710435,,,80627,0.042277,0,0.8591,1.2513,0
+before,female_body,Shape - Hips width,min,-0.25,False,width,-4.414144,0,edge distortion,13393,0.052622,0,0.7433,9.293,5
+before,female_trousers fitted,Shape - Hips width,min,-0.25,True,width,-6.04157,,,45093,0.059625,0,0.7502,1.1283,0
+before,female_wrap_top fitted,Shape - Hips width,min,-0.25,True,width,-1.565912,,,40371,0.068497,0,0.737,1.1405,0
+before,female_body,Shape - Hips width,max,0.25,False,width,4.553406,467,"edge distortion, arm contact",13393,0.052622,0,0.8802,9.6506,6
+before,female_trousers fitted,Shape - Hips width,max,0.25,True,width,6.084166,,,45093,0.059625,0,0.8958,1.2781,0
+before,female_wrap_top fitted,Shape - Hips width,max,0.25,True,width,1.572398,,,40371,0.068497,0,0.8857,1.2734,0
+before,female_body,Shape - Hips depth,min,-0.25,False,depth,-2.780492,0,edge distortion,13393,0.034767,0,0.3287,1.6058,2
+before,female_trousers fitted,Shape - Hips depth,min,-0.25,True,depth,-3.577253,,,45061,0.04137,0,0.75,1.1089,0
+before,female_wrap_top fitted,Shape - Hips depth,min,-0.25,True,depth,-3.847606,,,40353,0.057308,0,0.7228,1.1301,0
+before,female_body,Shape - Hips depth,max,0.25,False,depth,2.809364,0,,13393,0.034767,0,0.8049,1.9784,0
+before,female_trousers fitted,Shape - Hips depth,max,0.25,True,depth,3.597256,,,45061,0.04137,0,0.9202,1.25,0
+before,female_wrap_top fitted,Shape - Hips depth,max,0.25,True,depth,3.973553,,,40353,0.057308,0,0.9028,1.3038,0
+before,female_body,Shape - Torso length,min,-0.25,False,vertical travel,-6.125006,0,edge distortion,31923,0.121692,0,0.1263,13.6216,262
+before,female_hair fitted,Shape - Torso length,min,-0.25,True,vertical travel,-6.125011,,,18290,0.116375,0,0.9996,1.0005,0
+before,female_trousers fitted,Shape - Torso length,min,-0.25,True,vertical travel,-3.896764,,,22639,0.074039,0,0.6252,1.0,0
+before,female_wrap_top fitted,Shape - Torso length,min,-0.25,True,vertical travel,-6.125011,,,157915,0.116375,0,0.6464,1.0217,0
+before,female_body,Shape - Torso length,max,0.25,False,vertical travel,6.125015,0,edge distortion,31923,0.121692,0,0.1899,14.8463,185
+before,female_hair fitted,Shape - Torso length,max,0.25,True,vertical travel,6.125011,,,18290,0.116375,0,0.9995,1.0006,0
+before,female_trousers fitted,Shape - Torso length,max,0.25,True,vertical travel,3.896764,,,22639,0.074039,0,1.0,1.3748,0
+before,female_wrap_top fitted,Shape - Torso length,max,0.25,True,vertical travel,6.125011,,,157916,0.116375,0,0.9826,1.3601,0
+before,female_body,Shape - Upper arm thickness,min,-0.25,False,width,-0.455982,0,,5456,0.035858,0,0.6562,1.8897,0
+before,female_body,Shape - Upper arm thickness,max,0.25,False,width,0.455982,0,edge distortion,5456,0.035858,0,0.4871,2.0379,2
+before,female_body,Shape - Forearm thickness,min,-0.25,False,width,-0.843842,0,,5004,0.025842,0,0.6954,1.4498,0
+before,female_body,Shape - Forearm thickness,max,0.25,False,width,0.846016,0,,5004,0.025842,0,0.7611,1.8802,0
+before,female_body,Shape - Arm length,min,-0.25,False,vertical travel,-7.500007,0,edge distortion,12051,0.149011,0,0.1356,9.978,571
+before,female_body,Shape - Arm length,max,0.25,False,vertical travel,7.500004,0,edge distortion,12051,0.14901,0,0.0668,9.978,313
+before,female_body,Shape - Hand size,min,-0.25,False,width,-1.155041,0,edge distortion,4402,0.044887,0,0.5065,3.0306,1
+before,female_body,Shape - Hand size,max,0.25,False,width,1.155039,0,,4402,0.044887,0,0.5717,1.8127,0
+before,female_body,Shape - Thigh thickness,min,-0.25,False,width,-1.960285,0,edge distortion,12365,0.031574,0,0.7269,5.6534,3
+before,female_trousers fitted,Shape - Thigh thickness,min,-0.25,True,width,-2.65922,,,45961,0.035058,0,0.7472,1.2581,0
+before,female_wrap_top fitted,Shape - Thigh thickness,min,-0.25,True,width,-0.04319,,,506,0.001511,0,0.9322,1.0665,0
+before,female_body,Shape - Thigh thickness,max,0.25,False,width,1.977625,0,edge distortion,12365,0.031574,0,0.7879,5.3047,2
+before,female_trousers fitted,Shape - Thigh thickness,max,0.25,True,width,2.672445,,,45962,0.035058,0,0.8478,1.2692,0
+before,female_wrap_top fitted,Shape - Thigh thickness,max,0.25,True,width,0.045998,,,506,0.001511,0,0.9381,1.0714,0
+before,female_body,Shape - Calf thickness,min,-0.25,False,width,-1.894896,0,edge distortion,8439,0.040325,0,0.693,5.3333,2
+before,female_body,Shape - Calf thickness,max,0.25,False,width,2.012644,0,edge distortion,8439,0.040325,0,0.8975,5.6998,3
+before,female_body,Shape - Thigh length,min,-0.25,False,vertical travel,-5.250007,0,,42884,0.104307,0,0.75,1.0087,0
+before,female_hair fitted,Shape - Thigh length,min,-0.25,True,vertical travel,-5.250009,,,18290,0.09975,0,0.9995,1.0004,0
+before,female_trousers fitted,Shape - Thigh length,min,-0.25,True,vertical travel,-5.250009,,,64249,0.09975,0,0.7475,1.0125,0
+before,female_wrap_top fitted,Shape - Thigh length,min,-0.25,True,vertical travel,-5.250009,,,158552,0.09975,0,0.75,1.0341,0
+before,female_body,Shape - Thigh length,max,0.25,False,vertical travel,5.250016,0,,42884,0.104308,0,0.9927,1.2504,0
+before,female_hair fitted,Shape - Thigh length,max,0.25,True,vertical travel,5.250015,,,18290,0.09975,0,0.9995,1.0006,0
+before,female_trousers fitted,Shape - Thigh length,max,0.25,True,vertical travel,5.250006,,,64249,0.09975,0,0.994,1.2536,0
+before,female_wrap_top fitted,Shape - Thigh length,max,0.25,True,vertical travel,5.250009,,,158552,0.09975,0,0.9693,1.25,0
+before,female_body,Shape - Shin length,min,-0.25,False,vertical travel,-4.625006,0,,49536,0.09189,0,0.75,1.0087,0
+before,female_hair fitted,Shape - Shin length,min,-0.25,True,vertical travel,-4.625007,,,18290,0.087875,0,0.9995,1.0004,0
+before,female_trousers fitted,Shape - Shin length,min,-0.25,True,vertical travel,-4.625007,,,87501,0.087875,0,0.7485,1.0106,0
+before,female_wrap_top fitted,Shape - Shin length,min,-0.25,True,vertical travel,-4.625007,,,158552,0.087875,0,0.9766,1.0222,0
+before,female_body,Shape - Shin length,max,0.25,False,vertical travel,4.625015,0,,49536,0.09189,0,0.9927,1.25,0
+before,female_hair fitted,Shape - Shin length,max,0.25,True,vertical travel,4.625013,,,18290,0.087875,0,0.9995,1.0005,0
+before,female_trousers fitted,Shape - Shin length,max,0.25,True,vertical travel,4.625007,,,87501,0.087875,0,0.9935,1.2505,0
+before,female_wrap_top fitted,Shape - Shin length,max,0.25,True,vertical travel,4.625007,,,158552,0.087875,0,0.9693,1.0217,0
+before,female_body,Shape - Foot width,min,-0.25,False,width,-1.757574,0,,6023,0.021417,0,0.75,1.0573,0
+before,female_trousers fitted,Shape - Foot width,min,-0.25,True,width,-0.008038,,,1158,0.00232,0,0.9406,1.0571,0
+before,female_body,Shape - Foot width,max,0.25,False,width,1.757574,0,,6023,0.021417,0,0.9567,1.25,0
+before,female_trousers fitted,Shape - Foot width,max,0.25,True,width,0.144672,,,1158,0.00232,0,0.9556,1.0641,0
+before,female_body,Shape - Foot length,min,-0.25,False,depth,-3.922009,0,,6023,0.045133,0,0.7424,1.1557,0
+before,female_trousers fitted,Shape - Foot length,min,-0.25,True,depth,-0.018294,,,1149,0.004211,0,0.874,1.1362,0
+before,female_body,Shape - Foot length,max,0.25,False,depth,3.922009,0,,6023,0.045133,0,0.9078,1.2589,0
+before,female_trousers fitted,Shape - Foot length,max,0.25,True,depth,0.16389,,,1149,0.004211,0,0.8898,1.1455,0
+before,female_body,Shape - Shoulder width L,min,-0.25,False,width,-2.3511,240,"edge distortion, arm contact",9667,0.04967,0,0.0397,3.3795,163
+before,female_wrap_top fitted,Shape - Shoulder width L,min,-0.25,True,width,-1.918019,,,45787,0.037823,0,0.6997,1.1123,0
+before,female_body,Shape - Shoulder width L,max,0.25,False,width,2.475,0,edge distortion,9667,0.04967,0,0.7265,3.2325,111
+before,female_wrap_top fitted,Shape - Shoulder width L,max,0.25,True,width,1.918019,,,45787,0.037823,0,0.9141,1.3004,0
+before,female_body,Shape - Shoulder width R,min,-0.25,False,width,-2.080551,229,"edge distortion, arm contact",9639,0.04967,0,0.0013,4.7386,177
+before,female_wrap_top fitted,Shape - Shoulder width R,min,-0.25,True,width,-1.909374,,,45984,0.037719,0,0.6997,1.1125,0
+before,female_body,Shape - Shoulder width R,max,0.25,False,width,2.481212,0,edge distortion,9639,0.04967,0,0.6491,6.2556,132
+before,female_wrap_top fitted,Shape - Shoulder width R,max,0.25,True,width,1.909373,,,45984,0.037719,0,0.9109,1.3004,0
+before,female_body,Shape - Shoulder slope L,min,-0.25,False,vertical travel,-1.875003,0,edge distortion,7195,0.037253,0,0.3623,8.3039,9
+before,female_wrap_top fitted,Shape - Shoulder slope L,min,-0.25,True,vertical travel,-1.438022,,,21433,0.027322,0,0.7179,1.3414,0
+before,female_body,Shape - Shoulder slope L,max,0.25,False,vertical travel,1.875006,0,edge distortion,7195,0.037253,0,0.4407,6.7405,9
+before,female_wrap_top fitted,Shape - Shoulder slope L,max,0.25,True,vertical travel,1.438034,,,21425,0.027323,0,0.6647,1.3007,0
+before,female_body,Shape - Shoulder slope R,min,-0.25,False,vertical travel,-1.875003,0,edge distortion,7197,0.037253,0,0.2675,4.2773,6
+before,female_wrap_top fitted,Shape - Shoulder slope R,min,-0.25,True,vertical travel,-1.429759,,,21341,0.027165,0,0.7223,1.3503,0
+before,female_body,Shape - Shoulder slope R,max,0.25,False,vertical travel,1.875003,0,edge distortion,7197,0.037253,0,0.163,4.2773,11
+before,female_wrap_top fitted,Shape - Shoulder slope R,max,0.25,True,vertical travel,1.429765,,,21337,0.027166,0,0.6573,1.3069,0
+before,female_body,Shape - Upper arm thickness L,min,-0.25,False,width,-0.478937,0,,2745,0.035858,0,0.6624,1.8897,0
+before,female_body,Shape - Upper arm thickness L,max,0.25,False,width,0.522003,0,edge distortion,2745,0.035858,0,0.4871,1.9178,1
+before,female_body,Shape - Upper arm thickness R,min,-0.25,False,width,-0.455982,0,,2711,0.035414,0,0.6562,1.7307,0
+before,female_body,Shape - Upper arm thickness R,max,0.25,False,width,0.455982,0,edge distortion,2711,0.035414,0,0.6143,2.0379,1
+before,female_body,Shape - Forearm thickness L,min,-0.25,False,width,-0.843842,0,,2463,0.025676,0,0.6959,1.4498,0
+before,female_body,Shape - Forearm thickness L,max,0.25,False,width,0.846016,0,,2463,0.025676,0,0.7611,1.8802,0
+before,female_body,Shape - Forearm thickness R,min,-0.25,False,width,-0.77031,0,,2541,0.025842,0,0.6954,1.2924,0
+before,female_body,Shape - Forearm thickness R,max,0.25,False,width,0.77031,0,,2541,0.025842,0,0.7927,1.4848,0
+before,female_body,Shape - Arm length L,min,-0.25,False,vertical travel,-7.500007,0,edge distortion,6007,0.149011,0,0.1845,8.5124,295
+before,female_body,Shape - Arm length L,max,0.25,False,vertical travel,7.500004,0,edge distortion,6007,0.14901,0,0.0668,7.1141,140
+before,female_body,Shape - Arm length R,min,-0.25,False,vertical travel,-7.500007,0,edge distortion,6044,0.149011,0,0.1356,9.978,276
+before,female_body,Shape - Arm length R,max,0.25,False,vertical travel,7.500004,0,edge distortion,6044,0.14901,0,0.1109,9.978,173
+before,female_body,Shape - Hand size L,min,-0.25,False,width,-1.15774,0,edge distortion,2191,0.044721,0,0.5687,3.0306,1
+before,female_body,Shape - Hand size L,max,0.25,False,width,1.15831,0,,2191,0.044721,0,0.7056,1.8127,0
+before,female_body,Shape - Hand size R,min,-0.25,False,width,-1.155041,0,,2211,0.044887,0,0.5065,1.4333,0
+before,female_body,Shape - Hand size R,max,0.25,False,width,1.155039,0,,2211,0.044887,0,0.5717,1.6958,0
+before,female_body,Shape - Thigh thickness L,min,-0.25,False,width,-1.927912,0,edge distortion,6486,0.031574,0,0.7269,2.4462,3
+before,female_trousers fitted,Shape - Thigh thickness L,min,-0.25,True,width,-2.158344,,,25325,0.034651,0,0.7355,1.2566,0
+before,female_body,Shape - Thigh thickness L,max,0.25,False,width,1.947666,0,edge distortion,6486,0.031574,0,0.806,2.1947,1
+before,female_trousers fitted,Shape - Thigh thickness L,max,0.25,True,width,2.199676,,,25326,0.034651,0,0.8478,1.2754,0
+before,female_body,Shape - Thigh thickness R,min,-0.25,False,width,-1.960285,0,edge distortion,6435,0.031419,0,0.7465,5.6534,2
+before,female_trousers fitted,Shape - Thigh thickness R,min,-0.25,True,width,-2.121676,,,25259,0.035058,0,0.7365,1.2581,0
+before,female_wrap_top fitted,Shape - Thigh thickness R,min,-0.25,True,width,-0.04319,,,506,0.001511,0,0.9322,1.0665,0
+before,female_body,Shape - Thigh thickness R,max,0.25,False,width,1.977625,0,edge distortion,6435,0.031419,0,0.7879,5.3047,2
+before,female_trousers fitted,Shape - Thigh thickness R,max,0.25,True,width,2.16671,,,25259,0.035058,0,0.8498,1.2764,0
+before,female_wrap_top fitted,Shape - Thigh thickness R,max,0.25,True,width,0.045998,,,506,0.001511,0,0.9381,1.0714,0
+before,female_body,Shape - Calf thickness L,min,-0.25,False,width,-1.935772,0,,4217,0.040189,0,0.7494,1.6101,0
+before,female_body,Shape - Calf thickness L,max,0.25,False,width,2.042093,0,edge distortion,4217,0.040189,0,0.8975,2.1062,1
+before,female_body,Shape - Calf thickness R,min,-0.25,False,width,-1.894896,0,edge distortion,4222,0.040325,0,0.693,5.3333,2
+before,female_body,Shape - Calf thickness R,max,0.25,False,width,2.012644,0,edge distortion,4222,0.040325,0,0.9024,5.6998,2
+before,female_body,Shape - Thigh length L,min,-0.25,False,vertical travel,-5.250004,0,edge distortion,11903,0.104307,0,0.1262,43.3687,1109
+before,female_trousers fitted,Shape - Thigh length L,min,-0.25,True,vertical travel,-5.250003,,edge distortion,34492,0.09975,0,0.2908,3.2472,2033
+before,female_body,Shape - Thigh length L,max,0.25,False,vertical travel,5.250004,0,edge distortion,11902,0.104307,0,0.2456,42.749,964
+before,female_trousers fitted,Shape - Thigh length L,max,0.25,True,vertical travel,5.250003,,edge distortion,34492,0.09975,0,0.2915,3.2472,1634
+before,female_body,Shape - Thigh length R,min,-0.25,False,vertical travel,-5.250004,0,edge distortion,11831,0.104307,0,0.1293,9.075,1102
+before,female_trousers fitted,Shape - Thigh length R,min,-0.25,True,vertical travel,-5.250003,,edge distortion,34466,0.09975,0,0.297,3.2213,1800
+before,female_wrap_top fitted,Shape - Thigh length R,min,-0.25,True,vertical travel,-0.018945,,,95,0.00036,0,0.9286,1.0101,0
+before,female_body,Shape - Thigh length R,max,0.25,False,vertical travel,5.250004,0,edge distortion,11831,0.104307,0,0.2492,8.8345,1062
+before,female_trousers fitted,Shape - Thigh length R,max,0.25,True,vertical travel,5.250003,,edge distortion,34466,0.09975,0,0.2912,3.2213,1890
+before,female_wrap_top fitted,Shape - Thigh length R,max,0.25,True,vertical travel,0.018945,,,95,0.00036,0,0.9905,1.0751,0
+before,female_body,Shape - Shin length L,min,-0.25,False,vertical travel,-4.625003,0,edge distortion,5874,0.09189,0,0.0747,38.2461,624
+before,female_trousers fitted,Shape - Shin length L,min,-0.25,True,vertical travel,-4.375,,edge distortion,11269,0.083125,0,0.3648,1.9296,165
+before,female_body,Shape - Shin length L,max,0.25,False,vertical travel,4.625003,0,edge distortion,5874,0.09189,0,0.2368,37.6264,601
+before,female_trousers fitted,Shape - Shin length L,max,0.25,True,vertical travel,4.375,,edge distortion,11269,0.083125,0,0.5374,2.1011,22
+before,female_body,Shape - Shin length R,min,-0.25,False,vertical travel,-4.625,0,edge distortion,5813,0.09189,0,0.2862,8.0842,676
+before,female_trousers fitted,Shape - Shin length R,min,-0.25,True,vertical travel,-4.375001,,edge distortion,11314,0.083125,0,0.3518,1.9668,134
+before,female_body,Shape - Shin length R,max,0.25,False,vertical travel,4.625003,0,edge distortion,5813,0.09189,0,0.1089,7.8346,651
+before,female_trousers fitted,Shape - Shin length R,max,0.25,True,vertical travel,4.375,,edge distortion,11314,0.083125,0,0.5273,2.2168,33
+before,female_body,Shape - Foot width L,min,-0.25,False,width,-1.73497,0,,2998,0.020627,0,0.75,1.0573,0
+before,female_trousers fitted,Shape - Foot width L,min,-0.25,True,width,-0.008038,,,580,0.00232,0,0.9406,1.0553,0
+before,female_body,Shape - Foot width L,max,0.25,False,width,1.73497,0,,2998,0.020627,0,0.9567,1.25,0
+before,female_trousers fitted,Shape - Foot width L,max,0.25,True,width,0.144672,,,580,0.00232,0,0.9556,1.0641,0
+before,female_body,Shape - Foot width R,min,-0.25,False,width,-1.757574,0,,3025,0.021417,0,0.75,1.0401,0
+before,female_trousers fitted,Shape - Foot width R,min,-0.25,True,width,-0.008111,,,578,0.002292,0,0.9409,1.0571,0
+before,female_body,Shape - Foot width R,max,0.25,False,width,1.757574,0,,3025,0.021417,0,0.9644,1.25,0
+before,female_trousers fitted,Shape - Foot width R,max,0.25,True,width,0.141036,,,578,0.002292,0,0.9572,1.0629,0
+before,female_body,Shape - Foot length L,min,-0.25,False,depth,-3.922009,0,,2998,0.045133,0,0.7435,1.1557,0
+before,female_trousers fitted,Shape - Foot length L,min,-0.25,True,depth,-0.011063,,,579,0.004188,0,0.8764,1.1362,0
+before,female_body,Shape - Foot length L,max,0.25,False,depth,3.922009,0,,2998,0.045133,0,0.9172,1.2587,0
+before,female_trousers fitted,Shape - Foot length L,max,0.25,True,depth,0.155692,,,579,0.004188,0,0.8973,1.1407,0
+before,female_body,Shape - Foot length R,min,-0.25,False,depth,-3.918584,0,,3025,0.045025,0,0.7424,1.124,0
+before,female_trousers fitted,Shape - Foot length R,min,-0.25,True,depth,-0.018294,,,570,0.004211,0,0.874,1.1362,0
+before,female_body,Shape - Foot length R,max,0.25,False,depth,3.918584,0,,3025,0.045025,0,0.9078,1.2589,0
+before,female_trousers fitted,Shape - Foot length R,max,0.25,True,depth,0.16389,,,570,0.004211,0,0.8898,1.1455,0
+before,female_body,Shape - Knee width,min,-0.25,False,width,-1.525121,0,,5963,0.016289,0,0.7501,1.0837,0
+before,female_body,Shape - Knee width,max,0.25,False,width,1.525121,0,,5963,0.016289,0,0.9419,1.2499,0
+before,female_body,Shape - Knee width L,min,-0.25,False,width,-1.525121,0,,2981,0.016289,0,0.7504,1.0814,0
+before,female_body,Shape - Knee width L,max,0.25,False,width,1.525121,0,,2981,0.016289,0,0.942,1.2496,0
+before,female_body,Shape - Knee width R,min,-0.25,False,width,-1.473958,0,,2982,0.016068,0,0.7501,1.0837,0
+before,female_body,Shape - Knee width R,max,0.25,False,width,1.510435,0,,2982,0.016068,0,0.9419,1.2499,0
+before,female_trousers fitted,Fit - Calf width,min,-0.25,False,width,-2.31638,,,28382,0.04503,0,0.7403,1.1592,0
+before,female_trousers fitted,Fit - Calf width,max,0.25,False,width,2.468842,,,28382,0.04503,0,0.9288,1.3348,0
+before,female_trousers fitted,Fit - Calf width L,min,-0.25,False,width,-2.31638,,,14173,0.044919,0,0.7414,1.1592,0
+before,female_trousers fitted,Fit - Calf width L,max,0.25,False,width,2.468842,,,14173,0.044919,0,0.9332,1.3348,0
+before,female_trousers fitted,Fit - Calf width R,min,-0.25,False,width,-2.316045,,,14209,0.04503,0,0.7403,1.139,0
+before,female_trousers fitted,Fit - Calf width R,max,0.25,False,width,2.443579,,,14209,0.04503,0,0.9288,1.3341,0
+before,female_trousers fitted,Fit - Knee room,min,-0.25,False,width,-1.927248,,,22355,0.02014,0,0.7504,1.1043,0
+before,female_trousers fitted,Fit - Knee room,max,0.25,False,width,1.927248,,,22355,0.02014,0,0.9268,1.2497,0
+before,female_trousers fitted,Fit - Knee room L,min,-0.25,False,width,-1.927248,,,11172,0.02014,0,0.7504,1.1043,0
+before,female_trousers fitted,Fit - Knee room L,max,0.25,False,width,1.927248,,,11172,0.02014,0,0.9306,1.2497,0
+before,female_trousers fitted,Fit - Knee room R,min,-0.25,False,width,-1.895,,,11183,0.019744,0,0.7511,1.104,0
+before,female_trousers fitted,Fit - Knee room R,max,0.25,False,width,1.895,,,11183,0.019744,0,0.9268,1.2492,0
+after,female_body,Shape - Head width,min,-0.25,False,width,-2.921002,0,,5871,0.030604,0,0.75,1.0529,0
+after,female_hair fitted,Shape - Head width,min,-0.25,True,width,-4.577604,,,18290,0.045696,0,0.75,1.0,0
+after,female_wrap_top fitted,Shape - Head width,min,-0.25,True,width,-0.246264,,,5482,0.008657,0,0.8046,1.1078,0
+after,female_body,Shape - Head width,max,0.25,False,width,2.921002,0,,5871,0.030604,0,0.9507,1.25,0
+after,female_hair fitted,Shape - Head width,max,0.25,True,width,4.577603,,,18290,0.045695,0,1.0,1.25,0
+after,female_wrap_top fitted,Shape - Head width,max,0.25,True,width,0.712957,,,5482,0.008657,0,0.9141,1.211,0
+after,female_body,Shape - Head depth,min,-0.25,False,depth,-3.269913,0,,5870,0.038554,0,0.7444,1.1049,0
+after,female_hair fitted,Shape - Head depth,min,-0.25,True,depth,-4.890887,,,18290,0.049691,0,0.75,1.0,0
+after,female_wrap_top fitted,Shape - Head depth,min,-0.25,True,depth,-0.355364,,,5473,0.013751,0,0.7647,1.1202,0
+after,female_body,Shape - Head depth,max,0.25,False,depth,3.269913,0,,5870,0.038554,0,0.9372,1.307,0
+after,female_hair fitted,Shape - Head depth,max,0.25,True,depth,4.890885,,,18290,0.049691,0,1.0,1.25,0
+after,female_wrap_top fitted,Shape - Head depth,max,0.25,True,depth,0.769706,,,5473,0.013751,0,0.9115,1.2579,0
+after,female_body,Shape - Head height,min,-0.25,False,vertical travel,-3.499996,0,,5871,0.069538,0,0.7311,1.093,0
+after,female_hair fitted,Shape - Head height,min,-0.25,True,vertical travel,-4.537834,,,18290,0.086219,0,0.7499,1.0,0
+after,female_wrap_top fitted,Shape - Head height,min,-0.25,True,vertical travel,0.133552,,,5512,0.002537,0,0.9029,1.0936,0
+after,female_body,Shape - Head height,max,0.25,False,vertical travel,3.500005,0,,5871,0.069538,0,0.9071,1.2689,0
+after,female_hair fitted,Shape - Head height,max,0.25,True,vertical travel,4.537834,,,18290,0.086219,0,1.0,1.2501,0
+after,female_wrap_top fitted,Shape - Head height,max,0.25,True,vertical travel,-0.133552,,,5513,0.002537,0,0.9064,1.0982,0
+after,female_body,Shape - Shoulder width,min,-0.25,False,width,-4.9847,0,,15379,0.04967,0,0.5395,1.073,0
+after,female_wrap_top fitted,Shape - Shoulder width,min,-0.25,True,width,-3.859546,,,90580,0.037831,0,0.75,1.0829,0
+after,female_body,Shape - Shoulder width,max,0.25,False,width,4.984739,0,,15379,0.04967,0,0.9318,1.4606,0
+after,female_wrap_top fitted,Shape - Shoulder width,max,0.25,True,width,3.882622,,,90580,0.037831,0,0.934,1.2526,0
+after,female_body,Shape - Shoulder slope,min,-0.25,False,vertical travel,-1.875003,0,,15839,0.037253,0,0.7621,1.2684,0
+after,female_wrap_top fitted,Shape - Shoulder slope,min,-0.25,True,vertical travel,-1.536162,,,69879,0.029187,0,0.8176,1.2465,0
+after,female_body,Shape - Shoulder slope,max,0.25,False,vertical travel,1.875006,0,,15836,0.037253,0,0.7695,1.2628,0
+after,female_wrap_top fitted,Shape - Shoulder slope,max,0.25,True,vertical travel,1.536162,,,69862,0.029187,0,0.7729,1.2073,0
+after,female_body,Shape - Chest width,min,-0.25,False,width,-2.480703,0,,12338,0.026018,0,0.7502,1.3181,0
+after,female_trousers fitted,Shape - Chest width,min,-0.25,True,width,-0.006083,,,1465,0.001577,0,0.9709,1.0336,0
+after,female_wrap_top fitted,Shape - Chest width,min,-0.25,True,width,-4.219734,,,110794,0.041975,0,0.7487,1.0943,0
+after,female_body,Shape - Chest width,max,0.25,False,width,2.494331,0,,12338,0.026018,0,0.6819,1.2498,0
+after,female_trousers fitted,Shape - Chest width,max,0.25,True,width,0.006083,,,1465,0.001577,0,0.9694,1.031,0
+after,female_wrap_top fitted,Shape - Chest width,max,0.25,True,width,4.351439,,,110794,0.041975,0,0.9203,1.2599,0
+after,female_body,Shape - Chest depth,min,-0.25,False,depth,-3.024182,0,,12197,0.031495,0,0.7647,1.066,0
+after,female_trousers fitted,Shape - Chest depth,min,-0.25,True,depth,-0.004846,,,1468,0.001357,0,0.9802,1.0282,0
+after,female_wrap_top fitted,Shape - Chest depth,min,-0.25,True,depth,-3.454193,,,110779,0.034819,0,0.75,1.069,0
+after,female_body,Shape - Chest depth,max,0.25,False,depth,3.031687,0,,12197,0.031495,0,0.95,1.2408,0
+after,female_trousers fitted,Shape - Chest depth,max,0.25,True,depth,0.004846,,,1468,0.001357,0,0.9734,1.021,0
+after,female_wrap_top fitted,Shape - Chest depth,max,0.25,True,depth,3.489472,,,110779,0.034819,0,0.9431,1.25,0
+after,female_body,Shape - Waist width,min,-0.25,False,width,-3.679608,0,,11693,0.037767,0,0.7501,1.1236,0
+after,female_trousers fitted,Shape - Waist width,min,-0.25,True,width,-4.067953,,,21497,0.041461,0,0.7501,1.1537,0
+after,female_wrap_top fitted,Shape - Waist width,min,-0.25,True,width,-4.824007,,,80763,0.048912,0,0.7363,1.1847,0
+after,female_body,Shape - Waist width,max,0.25,False,width,3.696258,0,,11693,0.037767,0,0.9117,1.2499,0
+after,female_trousers fitted,Shape - Waist width,max,0.25,True,width,4.093555,,,21497,0.041461,0,0.8759,1.2499,0
+after,female_wrap_top fitted,Shape - Waist width,max,0.25,True,width,4.824006,,,80763,0.048912,0,0.8887,1.2966,0
+after,female_body,Shape - Waist depth,min,-0.25,False,depth,-2.742496,0,,11407,0.030185,0,0.75,1.0616,0
+after,female_trousers fitted,Shape - Waist depth,min,-0.25,True,depth,-3.016178,,,21568,0.033035,0,0.75,1.0797,0
+after,female_wrap_top fitted,Shape - Waist depth,min,-0.25,True,depth,-3.743491,,,80643,0.038068,0,0.75,1.1561,0
+after,female_body,Shape - Waist depth,max,0.25,False,depth,2.804785,0,,11407,0.030185,0,0.9565,1.25,0
+after,female_trousers fitted,Shape - Waist depth,max,0.25,True,depth,3.20885,,,21568,0.033035,0,0.9371,1.25,0
+after,female_wrap_top fitted,Shape - Waist depth,max,0.25,True,depth,3.74349,,,80644,0.038068,0,0.8781,1.25,0
+after,female_body,Shape - Hips width,min,-0.25,False,width,-5.393277,0,,13775,0.055021,0,0.7501,1.0979,0
+after,female_trousers fitted,Shape - Hips width,min,-0.25,True,width,-6.04157,,,45093,0.059625,0,0.7502,1.1283,0
+after,female_wrap_top fitted,Shape - Hips width,min,-0.25,True,width,-1.565911,,,40371,0.068497,0,0.737,1.1405,0
+after,female_body,Shape - Hips width,max,0.1,False,width,2.15731,0,,13768,0.022008,0,0.9675,1.1,0
+after,female_trousers fitted,Shape - Hips width,max,0.1,True,width,2.416628,,,44975,0.02385,0,0.9558,1.1072,0
+after,female_wrap_top fitted,Shape - Hips width,max,0.1,True,width,0.62896,,,40318,0.027399,0,0.9509,1.1082,0
+after,female_body,Shape - Hips depth,min,-0.25,False,depth,-2.890885,0,,13769,0.03252,0,0.7501,1.0565,0
+after,female_trousers fitted,Shape - Hips depth,min,-0.25,True,depth,-3.63292,,,45063,0.035929,0,0.75,1.0853,0
+after,female_wrap_top fitted,Shape - Hips depth,min,-0.25,True,depth,-3.847882,,,40371,0.050541,0,0.7348,1.1071,0
+after,female_body,Shape - Hips depth,max,0.25,False,depth,2.946567,0,,13769,0.03252,0,0.9578,1.2499,0
+after,female_trousers fitted,Shape - Hips depth,max,0.25,True,depth,3.676602,,,45063,0.035929,0,0.9346,1.25,0
+after,female_wrap_top fitted,Shape - Hips depth,max,0.25,True,depth,3.953972,,,40371,0.050541,0,0.9177,1.2847,0
+after,female_body,Shape - Torso length,min,-0.25,False,vertical travel,-6.125006,0,,31574,0.121692,0,0.6251,1.0838,0
+after,female_hair fitted,Shape - Torso length,min,-0.25,True,vertical travel,-6.125011,,,18290,0.116375,0,0.9996,1.0005,0
+after,female_trousers fitted,Shape - Torso length,min,-0.25,True,vertical travel,-3.896764,,,22639,0.074039,0,0.6252,1.0,0
+after,female_wrap_top fitted,Shape - Torso length,min,-0.25,True,vertical travel,-6.125011,,,157915,0.116375,0,0.6464,1.0217,0
+after,female_body,Shape - Torso length,max,0.25,False,vertical travel,6.125015,0,,31574,0.121692,0,0.9162,1.3749,0
+after,female_hair fitted,Shape - Torso length,max,0.25,True,vertical travel,6.125011,,,18290,0.116375,0,0.9995,1.0006,0
+after,female_trousers fitted,Shape - Torso length,max,0.25,True,vertical travel,3.896764,,,22639,0.074039,0,1.0,1.3748,0
+after,female_wrap_top fitted,Shape - Torso length,max,0.25,True,vertical travel,6.125011,,,157916,0.116375,0,0.9826,1.3601,0
+after,female_body,Shape - Upper arm thickness,min,-0.25,False,width,-0.910207,0,,9054,0.016025,0,0.7503,1.1445,0
+after,female_body,Shape - Upper arm thickness,max,0.25,False,width,0.910207,0,,9054,0.016025,0,0.8582,1.2497,0
+after,female_body,Shape - Forearm thickness,min,-0.25,False,width,-1.254953,0,,5389,0.017412,0,0.748,1.0748,0
+after,female_body,Shape - Forearm thickness,max,0.25,False,width,1.2802,0,,5389,0.017412,0,0.9407,1.2524,0
+after,female_body,Shape - Arm length,min,-0.25,False,vertical travel,-6.375007,0,,13351,0.126659,0,0.5532,1.1351,0
+after,female_body,Shape - Arm length,max,0.25,False,vertical travel,6.375004,0,,13352,0.126659,0,0.8826,1.4652,0
+after,female_body,Shape - Hand size,min,-0.25,False,width,-1.195118,0,,3312,0.04795,0,0.6649,1.0635,0
+after,female_body,Shape - Hand size,max,0.25,False,width,1.195116,0,,3312,0.04795,0,0.939,1.3478,0
+after,female_body,Shape - Thigh thickness,min,-0.25,False,width,-1.561279,0,,11508,0.029632,0,0.7493,1.0847,0
+after,female_trousers fitted,Shape - Thigh thickness,min,-0.25,True,width,-1.403804,,,42207,0.033557,0,0.7472,1.2333,0
+after,female_wrap_top fitted,Shape - Thigh thickness,min,-0.25,True,width,-0.043135,,,506,0.001457,0,0.9337,1.0636,0
+after,female_body,Shape - Thigh thickness,max,0.25,False,width,1.561279,0,,11508,0.029632,0,0.932,1.2509,0
+after,female_trousers fitted,Shape - Thigh thickness,max,0.25,True,width,1.403804,,,42207,0.033557,0,0.7762,1.251,0
+after,female_wrap_top fitted,Shape - Thigh thickness,max,0.25,True,width,0.045892,,,506,0.001457,0,0.9392,1.0691,0
+after,female_body,Shape - Calf thickness,min,-0.25,False,width,-2.033585,0,,10284,0.027425,0,0.7482,1.0738,0
+after,female_body,Shape - Calf thickness,max,0.25,False,width,2.043541,0,,10284,0.027425,0,0.9368,1.2523,0
+after,female_body,Shape - Thigh length,min,-0.25,False,vertical travel,-4.525009,0,,41579,0.089903,0,0.75,1.0043,0
+after,female_hair fitted,Shape - Thigh length,min,-0.25,True,vertical travel,-4.525009,,,18290,0.085975,0,0.9996,1.0002,0
+after,female_trousers fitted,Shape - Thigh length,min,-0.25,True,vertical travel,-4.525009,,,59440,0.085975,0,0.7473,1.0085,0
+after,female_wrap_top fitted,Shape - Thigh length,min,-0.25,True,vertical travel,-4.525009,,,158552,0.085975,0,0.75,1.0217,0
+after,female_body,Shape - Thigh length,max,0.25,False,vertical travel,4.525012,0,,41579,0.089903,0,0.9956,1.2508,0
+after,female_hair fitted,Shape - Thigh length,max,0.25,True,vertical travel,4.525016,,,18290,0.085975,0,0.9995,1.0005,0
+after,female_trousers fitted,Shape - Thigh length,max,0.25,True,vertical travel,4.525006,,,59440,0.085975,0,0.994,1.2592,0
+after,female_wrap_top fitted,Shape - Thigh length,max,0.25,True,vertical travel,4.525006,,,158552,0.085975,0,0.9763,1.25,0
+after,female_body,Shape - Shin length,min,-0.25,False,vertical travel,-5.350007,0,,49536,0.106294,0,0.75,1.0049,0
+after,female_hair fitted,Shape - Shin length,min,-0.25,True,vertical travel,-5.350007,,,18290,0.10165,0,0.9995,1.0005,0
+after,female_trousers fitted,Shape - Shin length,min,-0.25,True,vertical travel,-5.350007,,,87501,0.10165,0,0.7485,1.0084,0
+after,female_wrap_top fitted,Shape - Shin length,min,-0.25,True,vertical travel,-5.350007,,,158552,0.10165,0,0.9749,1.0195,0
+after,female_body,Shape - Shin length,max,0.25,False,vertical travel,5.350013,0,,49536,0.106294,0,0.9927,1.25,0
+after,female_hair fitted,Shape - Shin length,max,0.25,True,vertical travel,5.350007,,,18290,0.10165,0,0.9995,1.0005,0
+after,female_trousers fitted,Shape - Shin length,max,0.25,True,vertical travel,5.350007,,,87501,0.10165,0,0.9902,1.251,0
+after,female_wrap_top fitted,Shape - Shin length,max,0.25,True,vertical travel,5.350007,,,158552,0.10165,0,0.9749,1.0209,0
+after,female_body,Shape - Foot width,min,-0.25,False,width,-1.757574,0,,6132,0.021417,0,0.75,1.0392,0
+after,female_trousers fitted,Shape - Foot width,min,-0.25,True,width,-0.005012,,,1640,0.003222,0,0.9361,1.0496,0
+after,female_body,Shape - Foot width,max,0.25,False,width,1.757574,0,,6132,0.021417,0,0.9678,1.25,0
+after,female_trousers fitted,Shape - Foot width,max,0.25,True,width,0.191207,,,1639,0.003222,0,0.9608,1.0686,0
+after,female_body,Shape - Foot length,min,-0.25,False,depth,-3.92201,0,,6146,0.055067,0,0.75,1.0494,0
+after,female_trousers fitted,Shape - Foot length,min,-0.25,True,depth,-0.029215,,,1654,0.003769,0,0.9228,1.0617,0
+after,female_body,Shape - Foot length,max,0.25,False,depth,3.92201,0,,6146,0.055067,0,0.9613,1.25,0
+after,female_trousers fitted,Shape - Foot length,max,0.25,True,depth,0.199734,,,1654,0.003769,0,0.9496,1.084,0
+after,female_body,Shape - Shoulder width L,min,-0.25,False,width,-2.495029,0,,8161,0.04967,0,0.5446,1.073,0
+after,female_wrap_top fitted,Shape - Shoulder width L,min,-0.25,True,width,-1.94811,,,49529,0.037831,0,0.6996,1.0829,0
+after,female_body,Shape - Shoulder width L,max,0.25,False,width,2.495029,0,,8161,0.04967,0,0.9318,1.4562,0
+after,female_wrap_top fitted,Shape - Shoulder width L,max,0.25,True,width,1.94811,,,49529,0.037831,0,0.9354,1.3006,0
+after,female_body,Shape - Shoulder width R,min,-0.25,False,width,-2.49201,0,,8151,0.049669,0,0.5395,1.0726,0
+after,female_wrap_top fitted,Shape - Shoulder width R,min,-0.25,True,width,-1.893156,,,49743,0.037741,0,0.6997,1.0802,0
+after,female_body,Shape - Shoulder width R,max,0.25,False,width,2.492087,0,,8151,0.049669,0,0.9324,1.4606,0
+after,female_wrap_top fitted,Shape - Shoulder width R,max,0.25,True,width,1.909002,,,49743,0.037741,0,0.934,1.3004,0
+after,female_body,Shape - Shoulder slope L,min,-0.25,False,vertical travel,-1.875003,0,,8031,0.037253,0,0.7655,1.2628,0
+after,female_wrap_top fitted,Shape - Shoulder slope L,min,-0.25,True,vertical travel,-1.536162,,,34966,0.029187,0,0.8263,1.2465,0
+after,female_body,Shape - Shoulder slope L,max,0.25,False,vertical travel,1.875006,0,,8030,0.037253,0,0.7711,1.2628,0
+after,female_wrap_top fitted,Shape - Shoulder slope L,max,0.25,True,vertical travel,1.536162,,,34961,0.029187,0,0.7738,1.2073,0
+after,female_body,Shape - Shoulder slope R,min,-0.25,False,vertical travel,-1.875003,0,,7808,0.037253,0,0.7621,1.2684,0
+after,female_wrap_top fitted,Shape - Shoulder slope R,min,-0.25,True,vertical travel,-1.534682,,,34913,0.029159,0,0.8176,1.236,0
+after,female_body,Shape - Shoulder slope R,max,0.25,False,vertical travel,1.875003,0,,7806,0.037253,0,0.7695,1.2604,0
+after,female_wrap_top fitted,Shape - Shoulder slope R,max,0.25,True,vertical travel,1.534682,,,34901,0.029159,0,0.7729,1.2066,0
+after,female_body,Shape - Upper arm thickness L,min,-0.25,False,width,-0.917746,0,,4526,0.016025,0,0.7503,1.1445,0
+after,female_body,Shape - Upper arm thickness L,max,0.25,False,width,0.925925,0,,4526,0.016025,0,0.8582,1.2497,0
+after,female_body,Shape - Upper arm thickness R,min,-0.25,False,width,-0.910207,0,,4528,0.015938,0,0.7506,1.143,0
+after,female_body,Shape - Upper arm thickness R,max,0.25,False,width,0.910207,0,,4528,0.015938,0,0.8589,1.2494,0
+after,female_body,Shape - Forearm thickness L,min,-0.25,False,width,-1.270792,0,,2691,0.016775,0,0.7483,1.0748,0
+after,female_body,Shape - Forearm thickness L,max,0.25,False,width,1.279715,0,,2691,0.016775,0,0.9418,1.2519,0
+after,female_body,Shape - Forearm thickness R,min,-0.25,False,width,-1.254953,0,,2698,0.017412,0,0.748,1.0744,0
+after,female_body,Shape - Forearm thickness R,max,0.25,False,width,1.2802,0,,2698,0.017412,0,0.9407,1.2524,0
+after,female_body,Shape - Arm length L,min,-0.25,False,vertical travel,-6.375007,0,,6689,0.126659,0,0.5638,1.1246,0
+after,female_body,Shape - Arm length L,max,0.25,False,vertical travel,6.375004,0,,6689,0.126659,0,0.8912,1.4576,0
+after,female_body,Shape - Arm length R,min,-0.25,False,vertical travel,-6.375007,0,,6662,0.126659,0,0.5532,1.1351,0
+after,female_body,Shape - Arm length R,max,0.25,False,vertical travel,6.375004,0,,6663,0.126659,0,0.8826,1.4652,0
+after,female_body,Shape - Hand size L,min,-0.25,False,width,-1.209249,0,,1662,0.047949,0,0.6664,1.0635,0
+after,female_body,Shape - Hand size L,max,0.25,False,width,1.209249,0,,1662,0.047949,0,0.939,1.347,0
+after,female_body,Shape - Hand size R,min,-0.25,False,width,-1.195118,0,,1650,0.04795,0,0.6649,1.0634,0
+after,female_body,Shape - Hand size R,max,0.25,False,width,1.195116,0,,1650,0.04795,0,0.9391,1.3478,0
+after,female_body,Shape - Thigh thickness L,min,-0.25,False,width,-1.561279,0,,6151,0.029632,0,0.7493,1.0836,0
+after,female_trousers fitted,Shape - Thigh thickness L,min,-0.25,True,width,-1.367124,,,23437,0.033557,0,0.7471,1.2333,0
+after,female_body,Shape - Thigh thickness L,max,0.25,False,width,1.561279,0,,6151,0.029632,0,0.9326,1.2509,0
+after,female_trousers fitted,Shape - Thigh thickness L,max,0.25,True,width,1.367123,,,23437,0.033557,0,0.7762,1.2946,0
+after,female_body,Shape - Thigh thickness R,min,-0.25,False,width,-1.494425,0,,6135,0.029522,0,0.7493,1.0847,0
+after,female_trousers fitted,Shape - Thigh thickness R,min,-0.25,True,width,-1.333466,,,23371,0.033501,0,0.7451,1.219,0
+after,female_wrap_top fitted,Shape - Thigh thickness R,min,-0.25,True,width,-0.043135,,,506,0.001457,0,0.9337,1.0636,0
+after,female_body,Shape - Thigh thickness R,max,0.25,False,width,1.511414,0,,6135,0.029522,0,0.932,1.2509,0
+after,female_trousers fitted,Shape - Thigh thickness R,max,0.25,True,width,1.333467,,,23371,0.033501,0,0.7909,1.2912,0
+after,female_wrap_top fitted,Shape - Thigh thickness R,max,0.25,True,width,0.045892,,,506,0.001457,0,0.9392,1.0691,0
+after,female_body,Shape - Calf thickness L,min,-0.25,False,width,-2.033585,0,,5146,0.027288,0,0.7484,1.0738,0
+after,female_body,Shape - Calf thickness L,max,0.25,False,width,2.043541,0,,5146,0.027288,0,0.937,1.2522,0
+after,female_body,Shape - Calf thickness R,min,-0.25,False,width,-2.006442,0,,5138,0.027425,0,0.7482,1.0733,0
+after,female_body,Shape - Calf thickness R,max,0.25,False,width,2.014974,0,,5138,0.027425,0,0.9368,1.2523,0
+after,female_body,Shape - Thigh length L,min,-0.25,False,vertical travel,-4.525003,0,,12140,0.089903,0,0.7076,1.0766,0
+after,female_trousers fitted,Shape - Thigh length L,min,-0.25,True,vertical travel,-4.525003,,,34826,0.085975,0,0.579,1.2348,0
+after,female_body,Shape - Thigh length L,max,0.25,False,vertical travel,4.525006,0,,12140,0.089903,0,0.9237,1.2953,0
+after,female_trousers fitted,Shape - Thigh length L,max,0.25,True,vertical travel,4.525003,,,34826,0.085975,0,0.7919,1.4349,0
+after,female_body,Shape - Thigh length R,min,-0.25,False,vertical travel,-4.525003,0,,12152,0.089903,0,0.6876,1.052,0
+after,female_trousers fitted,Shape - Thigh length R,min,-0.25,True,vertical travel,-4.525003,,,34778,0.085975,0,0.5789,1.235,0
+after,female_wrap_top fitted,Shape - Thigh length R,min,-0.25,True,vertical travel,-0.249998,,,630,0.00475,0,0.75,1.0,0
+after,female_body,Shape - Thigh length R,max,0.25,False,vertical travel,4.525003,0,,12152,0.089903,0,0.9481,1.3174,0
+after,female_trousers fitted,Shape - Thigh length R,max,0.25,True,vertical travel,4.525003,,,34778,0.085975,0,0.7958,1.4347,0
+after,female_wrap_top fitted,Shape - Thigh length R,max,0.25,True,vertical travel,0.250001,,,630,0.00475,0,1.0,1.25,0
+after,female_body,Shape - Shin length L,min,-0.25,False,vertical travel,-5.350004,0,,6734,0.106294,0,0.75,1.0004,0
+after,female_trousers fitted,Shape - Shin length L,min,-0.25,True,vertical travel,-5.1,,,14011,0.0969,0,0.7485,1.0,0
+after,female_body,Shape - Shin length L,max,0.25,False,vertical travel,5.350004,0,,6734,0.106294,0,0.9985,1.25,0
+after,female_trousers fitted,Shape - Shin length L,max,0.25,True,vertical travel,5.1,,,14011,0.0969,0,1.0,1.2515,0
+after,female_body,Shape - Shin length R,min,-0.25,False,vertical travel,-5.350004,0,,6759,0.106294,0,0.75,1.0011,0
+after,female_trousers fitted,Shape - Shin length R,min,-0.25,True,vertical travel,-5.1,,,14050,0.0969,0,0.7496,1.0,0
+after,female_body,Shape - Shin length R,max,0.25,False,vertical travel,5.350004,0,,6759,0.106294,0,0.9985,1.25,0
+after,female_trousers fitted,Shape - Shin length R,max,0.25,True,vertical travel,5.1,,,14050,0.0969,0,1.0,1.2507,0
+after,female_body,Shape - Foot width L,min,-0.25,False,width,-1.73497,0,,3050,0.020627,0,0.75,1.0392,0
+after,female_trousers fitted,Shape - Foot width L,min,-0.25,True,width,-0.005012,,,822,0.003222,0,0.9367,1.0475,0
+after,female_body,Shape - Foot width L,max,0.25,False,width,1.73497,0,,3050,0.020627,0,0.9678,1.25,0
+after,female_trousers fitted,Shape - Foot width L,max,0.25,True,width,0.191207,,,819,0.003222,0,0.9608,1.0686,0
+after,female_body,Shape - Foot width R,min,-0.25,False,width,-1.757574,0,,3082,0.021417,0,0.75,1.0291,0
+after,female_trousers fitted,Shape - Foot width R,min,-0.25,True,width,-0.007956,,,818,0.003183,0,0.9361,1.0496,0
+after,female_body,Shape - Foot width R,max,0.25,False,width,1.757574,0,,3082,0.021417,0,0.9751,1.25,0
+after,female_trousers fitted,Shape - Foot width R,max,0.25,True,width,0.178479,,,820,0.003183,0,0.9615,1.0683,0
+after,female_body,Shape - Foot length L,min,-0.25,False,depth,-3.92201,0,,3058,0.055067,0,0.75,1.0487,0
+after,female_trousers fitted,Shape - Foot length L,min,-0.25,True,depth,-0.028229,,,827,0.003738,0,0.9228,1.0617,0
+after,female_body,Shape - Foot length L,max,0.25,False,depth,3.92201,0,,3058,0.055067,0,0.9643,1.25,0
+after,female_trousers fitted,Shape - Foot length L,max,0.25,True,depth,0.202884,,,827,0.003738,0,0.9526,1.084,0
+after,female_body,Shape - Foot length R,min,-0.25,False,depth,-3.918584,0,,3088,0.054959,0,0.75,1.0494,0
+after,female_trousers fitted,Shape - Foot length R,min,-0.25,True,depth,-0.029215,,,827,0.003769,0,0.9245,1.0606,0
+after,female_body,Shape - Foot length R,max,0.25,False,depth,3.918583,0,,3088,0.054959,0,0.9613,1.25,0
+after,female_trousers fitted,Shape - Foot length R,max,0.25,True,depth,0.199734,,,827,0.003769,0,0.9496,1.0822,0
+after,female_body,Shape - Knee width,min,-0.25,False,width,-1.504037,0,,5965,0.017538,0,0.7501,1.0858,0
+after,female_body,Shape - Knee width,max,0.25,False,width,1.504037,0,,5965,0.017538,0,0.9381,1.2499,0
+after,female_body,Shape - Knee width L,min,-0.25,False,width,-1.504037,0,,2985,0.017538,0,0.7504,1.0844,0
+after,female_body,Shape - Knee width L,max,0.25,False,width,1.504037,0,,2985,0.017538,0,0.9381,1.2496,0
+after,female_body,Shape - Knee width R,min,-0.25,False,width,-1.449959,0,,2980,0.017317,0,0.7501,1.0858,0
+after,female_body,Shape - Knee width R,max,0.25,False,width,1.489351,0,,2980,0.017317,0,0.9387,1.2499,0
+after,female_trousers fitted,Fit - Calf width,min,-0.25,False,width,-2.47395,,,34470,0.033001,0,0.7482,1.1347,0
+after,female_trousers fitted,Fit - Calf width,max,0.25,False,width,2.484009,,,34470,0.033001,0,0.9027,1.2533,0
+after,female_trousers fitted,Fit - Calf width L,min,-0.25,False,width,-2.47395,,,17212,0.032893,0,0.7482,1.1347,0
+after,female_trousers fitted,Fit - Calf width L,max,0.25,False,width,2.484009,,,17212,0.032893,0,0.9027,1.2533,0
+after,female_trousers fitted,Fit - Calf width R,min,-0.25,False,width,-2.43888,,,17258,0.033001,0,0.7484,1.1257,0
+after,female_trousers fitted,Fit - Calf width R,max,0.25,False,width,2.448841,,,17258,0.033001,0,0.9111,1.2521,0
+after,female_trousers fitted,Fit - Knee room,min,-0.25,False,width,-1.859066,,,22362,0.021118,0,0.7504,1.1144,0
+after,female_trousers fitted,Fit - Knee room,max,0.25,False,width,1.875966,,,22362,0.021118,0,0.9154,1.2497,0
+after,female_trousers fitted,Fit - Knee room L,min,-0.25,False,width,-1.859066,,,11174,0.021118,0,0.7504,1.1144,0
+after,female_trousers fitted,Fit - Knee room L,max,0.25,False,width,1.875966,,,11174,0.021118,0,0.9193,1.2497,0
+after,female_trousers fitted,Fit - Knee room R,min,-0.25,False,width,-1.856186,,,11188,0.020895,0,0.7511,1.1109,0
+after,female_trousers fitted,Fit - Knee room R,max,0.25,False,width,1.856188,,,11188,0.020895,0,0.9154,1.2492,0

@@ -10,7 +10,7 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import MagicMock, patch
 
-from MCP import connection, run, save
+from blender_connection import connection, run, save
 
 
 def local_execution(code, port=9876, timeout=30):
@@ -86,6 +86,14 @@ class OperationTests(unittest.TestCase):
         self.assertEqual(len(self.bpy.data.objects), 1)
         self.assertIs(self.bpy.data.objects['Actor'], self.object)
         self.assertEqual(self.object.location[0], 3)
+        self.bpy.ops.wm.save_as_mainfile.assert_not_called()
+
+    def test_bpy_script_runs_with_arguments(self):
+        path = self.folder / 'update.bpy'
+        path.write_text('import bpy, sys\nbpy.data.objects["Actor"].location[0] = int(sys.argv[1])\n')
+        with patch.object(run, 'execute', side_effect=local_execution):
+            run.run_file(path, script_args=['7'])
+        self.assertEqual(self.object.location[0], 7)
         self.bpy.ops.wm.save_as_mainfile.assert_not_called()
 
     def test_wrong_project_blocks_execution_and_saving(self):

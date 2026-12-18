@@ -9,7 +9,7 @@ from mathutils import Matrix, Quaternion
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from characters.repair.repair_rig import body_mesh, repair_rig
+from scripts.rigging.fine_tune import body_mesh, repair_rig
 
 
 def positions(obj):

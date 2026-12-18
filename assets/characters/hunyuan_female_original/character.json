@@ -1,0 +1,1801 @@
+{
+  "schema_version": 1,
+  "asset_id": "hunyuan_female_original",
+  "name": "Hunyuan Female (original comparison)",
+  "description": "Rigged humanoid character for the animation comparison.",
+  "model_file": "/mnt/HDD/Animation Workflow/Asset Library/characters/hunyuan_female/hunyuan-female.blend",
+  "preview_file": "character.png",
+  "format": "Blender",
+  "asset": {
+    "file": "/mnt/HDD/Animation Workflow/Asset Library/characters/hunyuan_female/hunyuan-female.blend",
+    "collection": "hunyuan-female"
+  },
+  "rig": {
+    "has_skeleton": true,
+    "has_animations": false,
+    "deform_bones": 65,
+    "bones": 77
+  },
+  "limitations": [
+    "Joint placement and skin deformation may need refinement. Colors remain provisional."
+  ],
+  "source_model": "/mnt/HDD/Animation Workflow/Asset Library/characters/hunyuan_female/source/hunyuan-female.glb",
+  "skeleton": {
+    "space": "armature_local",
+    "rig": "hunyuan-female-rig",
+    "bones": {
+      "mixamorig:Hips": {
+        "parent": null,
+        "connected": false,
+        "deform": true,
+        "head": [
+          -0.00259372,
+          0.0159863,
+          1.0165
+        ],
+        "tail": [
+          -0.0039411,
+          -0.01189015,
+          1.12100005
+        ],
+        "roll": -0.0
+      },
+      "mixamorig:Spine": {
+        "parent": "mixamorig:Hips",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.00134979,
+          0.00479815,
+          1.28344989
+        ],
+        "roll": -0.0
+      },
+      "mixamorig:Spine1": {
+        "parent": "mixamorig:Spine",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.0007527,
+          -0.00057216,
+          1.41158593
+        ],
+        "roll": 0.0
+      },
+      "mixamorig:Spine2": {
+        "parent": "mixamorig:Spine1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.00010586,
+          -0.00638999,
+          1.5503999
+        ],
+        "roll": 0.0
+      },
+      "mixamorig:Neck": {
+        "parent": "mixamorig:Spine2",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.00021019,
+          0.00833902,
+          1.63818002
+        ],
+        "roll": 0.0
+      },
+      "mixamorig:Head": {
+        "parent": "mixamorig:Neck",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.00153974,
+          0.02317059,
+          1.83539999
+        ],
+        "roll": 0.0
+      },
+      "mixamorig:HeadTop_End": {
+        "parent": "mixamorig:Head",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.00071093,
+          0.02803184,
+          1.88479996
+        ],
+        "roll": 0.0
+      },
+      "link.mixamorig:LeftShoulder": {
+        "parent": "mixamorig:Spine2",
+        "connected": true,
+        "deform": false,
+        "tail": [
+          0.04533608,
+          0.00761237,
+          1.53039289
+        ],
+        "roll": 2e-08
+      },
+      "mixamorig:LeftShoulder": {
+        "parent": "link.mixamorig:LeftShoulder",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.16819762,
+          0.04547063,
+          1.47629988
+        ],
+        "roll": -1e-07
+      },
+      "mixamorig:LeftArm": {
+        "parent": "mixamorig:LeftShoulder",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.20765138,
+          0.05287283,
+          1.18370008
+        ],
+        "roll": -7e-08
+      },
+      "mixamorig:LeftForeArm": {
+        "parent": "mixamorig:LeftArm",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.25625461,
+          0.0235495,
+          0.97275603
+        ],
+        "roll": 5e-08
+      },
+      "mixamorig:LeftHand": {
+        "parent": "mixamorig:LeftForeArm",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.27861598,
+          0.01737527,
+          0.84132946
+        ],
+        "roll": 4e-08
+      },
+      "mixamorig:LeftHandMiddle1": {
+        "parent": "mixamorig:LeftHand",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.27597478,
+          0.01658248,
+          0.80553764
+        ],
+        "roll": -1.38383794
+      },
+      "mixamorig:LeftHandMiddle2": {
+        "parent": "mixamorig:LeftHandMiddle1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.27079377,
+          0.01502735,
+          0.77973419
+        ],
+        "roll": -1.23803377
+      },
+      "mixamorig:LeftHandMiddle3": {
+        "parent": "mixamorig:LeftHandMiddle2",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.26626128,
+          0.01366687,
+          0.76391923
+        ],
+        "roll": -1.13656926
+      },
+      "mixamorig:LeftHandMiddle4": {
+        "parent": "mixamorig:LeftHandMiddle3",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.26433143,
+          0.01308761,
+          0.75809264
+        ],
+        "roll": -1.0834018
+      },
+      "link.mixamorig:LeftHandThumb1": {
+        "parent": "mixamorig:LeftHand",
+        "connected": true,
+        "deform": false,
+        "tail": [
+          0.24600425,
+          -0.00071292,
+          0.92281395
+        ],
+        "roll": -7e-08
+      },
+      "mixamorig:LeftHandThumb1": {
+        "parent": "link.mixamorig:LeftHandThumb1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.24175125,
+          -0.0107797,
+          0.87799752
+        ],
+        "roll": -1.31153941
+      },
+      "mixamorig:LeftHandThumb2": {
+        "parent": "mixamorig:LeftHandThumb1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.23827152,
+          -0.01901615,
+          0.84132946
+        ],
+        "roll": -1.31153989
+      },
+      "mixamorig:LeftHandThumb3": {
+        "parent": "mixamorig:LeftHandThumb2",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.23847073,
+          -0.01871804,
+          0.82055664
+        ],
+        "roll": -1.47676194
+      },
+      "mixamorig:LeftHandThumb4": {
+        "parent": "mixamorig:LeftHandThumb3",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.23857337,
+          -0.01856447,
+          0.80985552
+        ],
+        "roll": -1.47676337
+      },
+      "link.mixamorig:LeftHandIndex1": {
+        "parent": "mixamorig:LeftHand",
+        "connected": true,
+        "deform": false,
+        "tail": [
+          0.27533597,
+          -0.00830433,
+          0.84132946
+        ],
+        "roll": 4.1e-07
+      },
+      "mixamorig:LeftHandIndex1": {
+        "parent": "link.mixamorig:LeftHandIndex1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.27293247,
+          -0.00902577,
+          0.80875885
+        ],
+        "roll": -1.38383794
+      },
+      "mixamorig:LeftHandIndex2": {
+        "parent": "mixamorig:LeftHandIndex1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.26821774,
+          -0.01044094,
+          0.78527778
+        ],
+        "roll": -1.23803294
+      },
+      "mixamorig:LeftHandIndex3": {
+        "parent": "mixamorig:LeftHandIndex2",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.26409319,
+          -0.01167897,
+          0.77088612
+        ],
+        "roll": -1.13657129
+      },
+      "mixamorig:LeftHandIndex4": {
+        "parent": "mixamorig:LeftHandIndex3",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.26233703,
+          -0.0122061,
+          0.76558393
+        ],
+        "roll": -1.08340144
+      },
+      "link.mixamorig:LeftHandRing1": {
+        "parent": "mixamorig:LeftHand",
+        "connected": true,
+        "deform": false,
+        "tail": [
+          0.28365803,
+          0.0428103,
+          0.84132946
+        ],
+        "roll": 2e-08
+      },
+      "mixamorig:LeftHandRing1": {
+        "parent": "link.mixamorig:LeftHandRing1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.28136018,
+          0.04212058,
+          0.81019056
+        ],
+        "roll": -1.38383794
+      },
+      "mixamorig:LeftHandRing2": {
+        "parent": "mixamorig:LeftHandRing1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.27685267,
+          0.04076761,
+          0.7877416
+        ],
+        "roll": -1.23803186
+      },
+      "mixamorig:LeftHandRing3": {
+        "parent": "mixamorig:LeftHandRing2",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.27290943,
+          0.039584,
+          0.77398258
+        ],
+        "roll": -1.13657165
+      },
+      "mixamorig:LeftHandRing4": {
+        "parent": "mixamorig:LeftHandRing3",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.27123046,
+          0.03908004,
+          0.76891345
+        ],
+        "roll": -1.08340096
+      },
+      "link.mixamorig:LeftHandPinky1": {
+        "parent": "mixamorig:LeftHand",
+        "connected": true,
+        "deform": false,
+        "tail": [
+          0.28325808,
+          0.06604423,
+          0.84132946
+        ],
+        "roll": 2e-08
+      },
+      "mixamorig:LeftHandPinky1": {
+        "parent": "link.mixamorig:LeftHandPinky1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.28143564,
+          0.0654972,
+          0.81663311
+        ],
+        "roll": -1.38383746
+      },
+      "mixamorig:LeftHandPinky2": {
+        "parent": "mixamorig:LeftHandPinky1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.27786076,
+          0.06442416,
+          0.79882872
+        ],
+        "roll": -1.23803508
+      },
+      "mixamorig:LeftHandPinky3": {
+        "parent": "mixamorig:LeftHandPinky2",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.27473333,
+          0.06348544,
+          0.78791636
+        ],
+        "roll": -1.1365695
+      },
+      "mixamorig:LeftHandPinky4": {
+        "parent": "mixamorig:LeftHandPinky3",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.27340174,
+          0.06308574,
+          0.78389603
+        ],
+        "roll": -1.08339942
+      },
+      "link.mixamorig:RightShoulder": {
+        "parent": "mixamorig:Spine2",
+        "connected": true,
+        "deform": false,
+        "tail": [
+          -0.04465734,
+          0.00757482,
+          1.53039289
+        ],
+        "roll": -1.6e-07
+      },
+      "mixamorig:RightShoulder": {
+        "parent": "link.mixamorig:RightShoulder",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.16511136,
+          0.04533156,
+          1.47629988
+        ],
+        "roll": 9e-08
+      },
+      "mixamorig:RightArm": {
+        "parent": "mixamorig:RightShoulder",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.20384119,
+          0.05271111,
+          1.18370008
+        ],
+        "roll": 9e-08
+      },
+      "mixamorig:RightForeArm": {
+        "parent": "mixamorig:RightArm",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.25559944,
+          0.02311118,
+          0.96930754
+        ],
+        "roll": -1e-08
+      },
+      "mixamorig:RightHand": {
+        "parent": "mixamorig:RightForeArm",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.27950388,
+          0.01756535,
+          0.84246182
+        ],
+        "roll": 1e-08
+      },
+      "mixamorig:RightHandMiddle1": {
+        "parent": "mixamorig:RightHand",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.27685297,
+          0.01678803,
+          0.80672628
+        ],
+        "roll": 1.38389099
+      },
+      "mixamorig:RightHandMiddle2": {
+        "parent": "mixamorig:RightHandMiddle1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.27165294,
+          0.01526324,
+          0.78096348
+        ],
+        "roll": 1.23668468
+      },
+      "mixamorig:RightHandMiddle3": {
+        "parent": "mixamorig:RightHandMiddle2",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.26710382,
+          0.01392931,
+          0.76517338
+        ],
+        "roll": 1.13429725
+      },
+      "mixamorig:RightHandMiddle4": {
+        "parent": "mixamorig:RightHandMiddle3",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.26516688,
+          0.01336135,
+          0.75935596
+        ],
+        "roll": 1.08065057
+      },
+      "link.mixamorig:RightHandThumb1": {
+        "parent": "mixamorig:RightHand",
+        "connected": true,
+        "deform": false,
+        "tail": [
+          -0.24477904,
+          -0.00097458,
+          0.92110616
+        ],
+        "roll": -3.5e-07
+      },
+      "mixamorig:RightHandThumb1": {
+        "parent": "link.mixamorig:RightHandThumb1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.24028951,
+          -0.01096806,
+          0.87785178
+        ],
+        "roll": 1.29559231
+      },
+      "mixamorig:RightHandThumb2": {
+        "parent": "mixamorig:RightHandThumb1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.23661627,
+          -0.01914455,
+          0.84246182
+        ],
+        "roll": 1.29559255
+      },
+      "mixamorig:RightHandThumb3": {
+        "parent": "mixamorig:RightHandThumb2",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.23706011,
+          -0.01863569,
+          0.82079685
+        ],
+        "roll": 1.49042583
+      },
+      "mixamorig:RightHandThumb4": {
+        "parent": "mixamorig:RightHandThumb3",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.23728876,
+          -0.01837355,
+          0.80963606
+        ],
+        "roll": 1.49042523
+      },
+      "link.mixamorig:RightHandIndex1": {
+        "parent": "mixamorig:RightHand",
+        "connected": true,
+        "deform": false,
+        "tail": [
+          -0.27664727,
+          -0.00777331,
+          0.84246182
+        ],
+        "roll": 4.66e-06
+      },
+      "mixamorig:RightHandIndex1": {
+        "parent": "link.mixamorig:RightHandIndex1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.27423495,
+          -0.00848067,
+          0.80994248
+        ],
+        "roll": 1.38389134
+      },
+      "mixamorig:RightHandIndex2": {
+        "parent": "mixamorig:RightHandIndex1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.26950288,
+          -0.00986823,
+          0.78649837
+        ],
+        "roll": 1.2366823
+      },
+      "mixamorig:RightHandIndex3": {
+        "parent": "mixamorig:RightHandIndex2",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.26536322,
+          -0.01108211,
+          0.77212936
+        ],
+        "roll": 1.13430059
+      },
+      "mixamorig:RightHandIndex4": {
+        "parent": "mixamorig:RightHandIndex3",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.26360059,
+          -0.01159895,
+          0.76683551
+        ],
+        "roll": 1.08064842
+      },
+      "link.mixamorig:RightHandRing1": {
+        "parent": "mixamorig:RightHand",
+        "connected": true,
+        "deform": false,
+        "tail": [
+          -0.28562176,
+          0.04266268,
+          0.84246182
+        ],
+        "roll": 3e-08
+      },
+      "mixamorig:RightHandRing1": {
+        "parent": "link.mixamorig:RightHandRing1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.28331548,
+          0.04198642,
+          0.81137192
+        ],
+        "roll": 1.38389158
+      },
+      "mixamorig:RightHandRing2": {
+        "parent": "mixamorig:RightHandRing1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.27879143,
+          0.04065984,
+          0.78895825
+        ],
+        "roll": 1.23668385
+      },
+      "mixamorig:RightHandRing3": {
+        "parent": "mixamorig:RightHandRing2",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.27483371,
+          0.03949932,
+          0.77522087
+        ],
+        "roll": 1.13429785
+      },
+      "mixamorig:RightHandRing4": {
+        "parent": "mixamorig:RightHandRing3",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.27314857,
+          0.0390052,
+          0.77015972
+        ],
+        "roll": 1.08064985
+      },
+      "link.mixamorig:RightHandPinky1": {
+        "parent": "mixamorig:RightHand",
+        "connected": true,
+        "deform": false,
+        "tail": [
+          -0.28439838,
+          0.06558813,
+          0.84246182
+        ],
+        "roll": 2e-08
+      },
+      "mixamorig:RightHandPinky1": {
+        "parent": "link.mixamorig:RightHandPinky1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.28256923,
+          0.06505178,
+          0.81780428
+        ],
+        "roll": 1.38389039
+      },
+      "mixamorig:RightHandPinky2": {
+        "parent": "mixamorig:RightHandPinky1",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.27898124,
+          0.06399968,
+          0.80002797
+        ],
+        "roll": 1.23668623
+      },
+      "mixamorig:RightHandPinky3": {
+        "parent": "mixamorig:RightHandPinky2",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.27584234,
+          0.06307926,
+          0.78913277
+        ],
+        "roll": 1.13429689
+      },
+      "mixamorig:RightHandPinky4": {
+        "parent": "mixamorig:RightHandPinky3",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.27450585,
+          0.06268737,
+          0.78511876
+        ],
+        "roll": 1.080652
+      },
+      "link.mixamorig:LeftUpLeg": {
+        "parent": "mixamorig:Hips",
+        "connected": true,
+        "deform": false,
+        "tail": [
+          0.09650596,
+          0.00937158,
+          0.94999999
+        ],
+        "roll": 1e-08
+      },
+      "mixamorig:LeftUpLeg": {
+        "parent": "link.mixamorig:LeftUpLeg",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.136674,
+          -0.00371405,
+          0.56999999
+        ],
+        "roll": -3e-08
+      },
+      "mixamorig:LeftLeg": {
+        "parent": "mixamorig:LeftUpLeg",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.17475402,
+          0.04652898,
+          0.13679999
+        ],
+        "roll": -4e-08
+      },
+      "mixamorig:LeftFoot": {
+        "parent": "mixamorig:LeftLeg",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.19026083,
+          -0.09515473,
+          0.0285
+        ],
+        "roll": -1.9e-07
+      },
+      "mixamorig:LeftToeBase": {
+        "parent": "mixamorig:LeftFoot",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.19026083,
+          -0.13953501,
+          0.0209
+        ],
+        "roll": -3.26e-06
+      },
+      "mixamorig:LeftToe_End": {
+        "parent": "mixamorig:LeftToeBase",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          0.19026083,
+          -0.14486064,
+          0.019988
+        ],
+        "roll": -1.3e-07
+      },
+      "link.mixamorig:RightUpLeg": {
+        "parent": "mixamorig:Hips",
+        "connected": true,
+        "deform": false,
+        "tail": [
+          -0.09655385,
+          0.01447361,
+          0.95000005
+        ],
+        "roll": -1.3e-07
+      },
+      "mixamorig:RightUpLeg": {
+        "parent": "link.mixamorig:RightUpLeg",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.13068618,
+          -0.00352523,
+          0.56999993
+        ],
+        "roll": -1e-08
+      },
+      "mixamorig:RightLeg": {
+        "parent": "mixamorig:RightUpLeg",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.17460385,
+          0.04561013,
+          0.13679999
+        ],
+        "roll": 1.2e-07
+      },
+      "mixamorig:RightFoot": {
+        "parent": "mixamorig:RightLeg",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.19108137,
+          -0.09456569,
+          0.0285
+        ],
+        "roll": 2.8e-07
+      },
+      "mixamorig:RightToeBase": {
+        "parent": "mixamorig:RightFoot",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.19108137,
+          -0.13877639,
+          0.0209
+        ],
+        "roll": 1.7e-06
+      },
+      "mixamorig:RightToe_End": {
+        "parent": "mixamorig:RightToeBase",
+        "connected": true,
+        "deform": true,
+        "tail": [
+          -0.19108137,
+          -0.14408168,
+          0.019988
+        ],
+        "roll": 2e-07
+      }
+    }
+  },
+  "height_m": 1.9,
+  "type": "character",
+  "components": {},
+  "source_settings": {
+    "schema_version": 1,
+    "asset_id": "hunyuan_female",
+    "name": "Hunyuan Female",
+    "description": "Stylized humanoid female with a wrap tunic, loose trousers and bare feet. Generated from the front view of a character sheet.",
+    "model_file": "/mnt/HDD/Animation Workflow/Asset Library/characters/hunyuan_female/source/hunyuan-female.glb",
+    "preview_file": "source.png",
+    "format": "glTF 2.0 binary",
+    "tags": [
+      "hunyuan3d",
+      "generated",
+      "unrigged",
+      "untextured"
+    ],
+    "generation": {
+      "model": "Hunyuan3D-2.1",
+      "reference_image": "/mnt/HDD/Animation Workflow/Asset Library/images/female-character-sheet/female-character-sheet.png",
+      "reference_sha256": "4d19689e6251fd614596286ec1e18f13fa4e1e994635f9fbe5484b21270eaafb",
+      "crop_pixels": [
+        4,
+        96,
+        279,
+        882
+      ],
+      "steps": 40,
+      "resolution": 256,
+      "seed": 42,
+      "background": "auto"
+    },
+    "geometry": {
+      "vertices": 53618,
+      "triangles": 107232,
+      "watertight": true,
+      "extents_gltf_xyz": [
+        0.6301376223564148,
+        1.9872421026229858,
+        0.3793867230415344
+      ],
+      "coordinate_system": "glTF Y-up, converted to Z-up by the Blender importer",
+      "scale": "Normalized model. Set the intended physical size when importing."
+    },
+    "rig": {
+      "has_skeleton": false,
+      "has_animations": false
+    },
+    "materials": {
+      "textured": false
+    },
+    "preview": {
+      "type": "neutral clay render",
+      "changes_model_materials": false
+    },
+    "limitations": [
+      "Generated face, fingers and hidden surfaces may need modeling corrections."
+    ],
+    "license": "Not recorded. Check the source image rights and Hunyuan license for intended use.",
+    "skeleton": {
+      "space": "armature_local",
+      "rig": "hunyuan-female-rig",
+      "bones": {
+        "mixamorig:Hips": {
+          "parent": null,
+          "connected": false,
+          "deform": true,
+          "head": [
+            -0.00259372,
+            0.0159863,
+            1.0165
+          ],
+          "tail": [
+            -0.0039411,
+            -0.01189015,
+            1.12100005
+          ],
+          "roll": -0.0
+        },
+        "mixamorig:Spine": {
+          "parent": "mixamorig:Hips",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.00134979,
+            0.00479815,
+            1.28344989
+          ],
+          "roll": -0.0
+        },
+        "mixamorig:Spine1": {
+          "parent": "mixamorig:Spine",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.0007527,
+            -0.00057216,
+            1.41158593
+          ],
+          "roll": 0.0
+        },
+        "mixamorig:Spine2": {
+          "parent": "mixamorig:Spine1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.00010586,
+            -0.00638999,
+            1.5503999
+          ],
+          "roll": 0.0
+        },
+        "mixamorig:Neck": {
+          "parent": "mixamorig:Spine2",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.00021019,
+            0.00833902,
+            1.63818002
+          ],
+          "roll": 0.0
+        },
+        "mixamorig:Head": {
+          "parent": "mixamorig:Neck",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.00153974,
+            0.02317059,
+            1.83539999
+          ],
+          "roll": 0.0
+        },
+        "mixamorig:HeadTop_End": {
+          "parent": "mixamorig:Head",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.00071093,
+            0.02803184,
+            1.88479996
+          ],
+          "roll": 0.0
+        },
+        "link.mixamorig:LeftShoulder": {
+          "parent": "mixamorig:Spine2",
+          "connected": true,
+          "deform": false,
+          "tail": [
+            0.04533608,
+            0.00761237,
+            1.53039289
+          ],
+          "roll": 2e-08
+        },
+        "mixamorig:LeftShoulder": {
+          "parent": "link.mixamorig:LeftShoulder",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.16819762,
+            0.04547063,
+            1.47629988
+          ],
+          "roll": -1e-07
+        },
+        "mixamorig:LeftArm": {
+          "parent": "mixamorig:LeftShoulder",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.20765138,
+            0.05287283,
+            1.18370008
+          ],
+          "roll": -7e-08
+        },
+        "mixamorig:LeftForeArm": {
+          "parent": "mixamorig:LeftArm",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.25625461,
+            0.0235495,
+            0.97275603
+          ],
+          "roll": 5e-08
+        },
+        "mixamorig:LeftHand": {
+          "parent": "mixamorig:LeftForeArm",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.27861598,
+            0.01737527,
+            0.84132946
+          ],
+          "roll": 4e-08
+        },
+        "mixamorig:LeftHandMiddle1": {
+          "parent": "mixamorig:LeftHand",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.27597478,
+            0.01658248,
+            0.80553764
+          ],
+          "roll": -1.38383794
+        },
+        "mixamorig:LeftHandMiddle2": {
+          "parent": "mixamorig:LeftHandMiddle1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.27079377,
+            0.01502735,
+            0.77973419
+          ],
+          "roll": -1.23803377
+        },
+        "mixamorig:LeftHandMiddle3": {
+          "parent": "mixamorig:LeftHandMiddle2",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.26626128,
+            0.01366687,
+            0.76391923
+          ],
+          "roll": -1.13656926
+        },
+        "mixamorig:LeftHandMiddle4": {
+          "parent": "mixamorig:LeftHandMiddle3",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.26433143,
+            0.01308761,
+            0.75809264
+          ],
+          "roll": -1.0834018
+        },
+        "link.mixamorig:LeftHandThumb1": {
+          "parent": "mixamorig:LeftHand",
+          "connected": true,
+          "deform": false,
+          "tail": [
+            0.24600425,
+            -0.00071292,
+            0.92281395
+          ],
+          "roll": -7e-08
+        },
+        "mixamorig:LeftHandThumb1": {
+          "parent": "link.mixamorig:LeftHandThumb1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.24175125,
+            -0.0107797,
+            0.87799752
+          ],
+          "roll": -1.31153941
+        },
+        "mixamorig:LeftHandThumb2": {
+          "parent": "mixamorig:LeftHandThumb1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.23827152,
+            -0.01901615,
+            0.84132946
+          ],
+          "roll": -1.31153989
+        },
+        "mixamorig:LeftHandThumb3": {
+          "parent": "mixamorig:LeftHandThumb2",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.23847073,
+            -0.01871804,
+            0.82055664
+          ],
+          "roll": -1.47676194
+        },
+        "mixamorig:LeftHandThumb4": {
+          "parent": "mixamorig:LeftHandThumb3",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.23857337,
+            -0.01856447,
+            0.80985552
+          ],
+          "roll": -1.47676337
+        },
+        "link.mixamorig:LeftHandIndex1": {
+          "parent": "mixamorig:LeftHand",
+          "connected": true,
+          "deform": false,
+          "tail": [
+            0.27533597,
+            -0.00830433,
+            0.84132946
+          ],
+          "roll": 4.1e-07
+        },
+        "mixamorig:LeftHandIndex1": {
+          "parent": "link.mixamorig:LeftHandIndex1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.27293247,
+            -0.00902577,
+            0.80875885
+          ],
+          "roll": -1.38383794
+        },
+        "mixamorig:LeftHandIndex2": {
+          "parent": "mixamorig:LeftHandIndex1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.26821774,
+            -0.01044094,
+            0.78527778
+          ],
+          "roll": -1.23803294
+        },
+        "mixamorig:LeftHandIndex3": {
+          "parent": "mixamorig:LeftHandIndex2",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.26409319,
+            -0.01167897,
+            0.77088612
+          ],
+          "roll": -1.13657129
+        },
+        "mixamorig:LeftHandIndex4": {
+          "parent": "mixamorig:LeftHandIndex3",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.26233703,
+            -0.0122061,
+            0.76558393
+          ],
+          "roll": -1.08340144
+        },
+        "link.mixamorig:LeftHandRing1": {
+          "parent": "mixamorig:LeftHand",
+          "connected": true,
+          "deform": false,
+          "tail": [
+            0.28365803,
+            0.0428103,
+            0.84132946
+          ],
+          "roll": 2e-08
+        },
+        "mixamorig:LeftHandRing1": {
+          "parent": "link.mixamorig:LeftHandRing1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.28136018,
+            0.04212058,
+            0.81019056
+          ],
+          "roll": -1.38383794
+        },
+        "mixamorig:LeftHandRing2": {
+          "parent": "mixamorig:LeftHandRing1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.27685267,
+            0.04076761,
+            0.7877416
+          ],
+          "roll": -1.23803186
+        },
+        "mixamorig:LeftHandRing3": {
+          "parent": "mixamorig:LeftHandRing2",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.27290943,
+            0.039584,
+            0.77398258
+          ],
+          "roll": -1.13657165
+        },
+        "mixamorig:LeftHandRing4": {
+          "parent": "mixamorig:LeftHandRing3",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.27123046,
+            0.03908004,
+            0.76891345
+          ],
+          "roll": -1.08340096
+        },
+        "link.mixamorig:LeftHandPinky1": {
+          "parent": "mixamorig:LeftHand",
+          "connected": true,
+          "deform": false,
+          "tail": [
+            0.28325808,
+            0.06604423,
+            0.84132946
+          ],
+          "roll": 2e-08
+        },
+        "mixamorig:LeftHandPinky1": {
+          "parent": "link.mixamorig:LeftHandPinky1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.28143564,
+            0.0654972,
+            0.81663311
+          ],
+          "roll": -1.38383746
+        },
+        "mixamorig:LeftHandPinky2": {
+          "parent": "mixamorig:LeftHandPinky1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.27786076,
+            0.06442416,
+            0.79882872
+          ],
+          "roll": -1.23803508
+        },
+        "mixamorig:LeftHandPinky3": {
+          "parent": "mixamorig:LeftHandPinky2",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.27473333,
+            0.06348544,
+            0.78791636
+          ],
+          "roll": -1.1365695
+        },
+        "mixamorig:LeftHandPinky4": {
+          "parent": "mixamorig:LeftHandPinky3",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.27340174,
+            0.06308574,
+            0.78389603
+          ],
+          "roll": -1.08339942
+        },
+        "link.mixamorig:RightShoulder": {
+          "parent": "mixamorig:Spine2",
+          "connected": true,
+          "deform": false,
+          "tail": [
+            -0.04465734,
+            0.00757482,
+            1.53039289
+          ],
+          "roll": -1.6e-07
+        },
+        "mixamorig:RightShoulder": {
+          "parent": "link.mixamorig:RightShoulder",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.16511136,
+            0.04533156,
+            1.47629988
+          ],
+          "roll": 9e-08
+        },
+        "mixamorig:RightArm": {
+          "parent": "mixamorig:RightShoulder",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.20384119,
+            0.05271111,
+            1.18370008
+          ],
+          "roll": 9e-08
+        },
+        "mixamorig:RightForeArm": {
+          "parent": "mixamorig:RightArm",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.25559944,
+            0.02311118,
+            0.96930754
+          ],
+          "roll": -1e-08
+        },
+        "mixamorig:RightHand": {
+          "parent": "mixamorig:RightForeArm",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.27950388,
+            0.01756535,
+            0.84246182
+          ],
+          "roll": 1e-08
+        },
+        "mixamorig:RightHandMiddle1": {
+          "parent": "mixamorig:RightHand",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.27685297,
+            0.01678803,
+            0.80672628
+          ],
+          "roll": 1.38389099
+        },
+        "mixamorig:RightHandMiddle2": {
+          "parent": "mixamorig:RightHandMiddle1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.27165294,
+            0.01526324,
+            0.78096348
+          ],
+          "roll": 1.23668468
+        },
+        "mixamorig:RightHandMiddle3": {
+          "parent": "mixamorig:RightHandMiddle2",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.26710382,
+            0.01392931,
+            0.76517338
+          ],
+          "roll": 1.13429725
+        },
+        "mixamorig:RightHandMiddle4": {
+          "parent": "mixamorig:RightHandMiddle3",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.26516688,
+            0.01336135,
+            0.75935596
+          ],
+          "roll": 1.08065057
+        },
+        "link.mixamorig:RightHandThumb1": {
+          "parent": "mixamorig:RightHand",
+          "connected": true,
+          "deform": false,
+          "tail": [
+            -0.24477904,
+            -0.00097458,
+            0.92110616
+          ],
+          "roll": -3.5e-07
+        },
+        "mixamorig:RightHandThumb1": {
+          "parent": "link.mixamorig:RightHandThumb1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.24028951,
+            -0.01096806,
+            0.87785178
+          ],
+          "roll": 1.29559231
+        },
+        "mixamorig:RightHandThumb2": {
+          "parent": "mixamorig:RightHandThumb1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.23661627,
+            -0.01914455,
+            0.84246182
+          ],
+          "roll": 1.29559255
+        },
+        "mixamorig:RightHandThumb3": {
+          "parent": "mixamorig:RightHandThumb2",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.23706011,
+            -0.01863569,
+            0.82079685
+          ],
+          "roll": 1.49042583
+        },
+        "mixamorig:RightHandThumb4": {
+          "parent": "mixamorig:RightHandThumb3",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.23728876,
+            -0.01837355,
+            0.80963606
+          ],
+          "roll": 1.49042523
+        },
+        "link.mixamorig:RightHandIndex1": {
+          "parent": "mixamorig:RightHand",
+          "connected": true,
+          "deform": false,
+          "tail": [
+            -0.27664727,
+            -0.00777331,
+            0.84246182
+          ],
+          "roll": 4.66e-06
+        },
+        "mixamorig:RightHandIndex1": {
+          "parent": "link.mixamorig:RightHandIndex1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.27423495,
+            -0.00848067,
+            0.80994248
+          ],
+          "roll": 1.38389134
+        },
+        "mixamorig:RightHandIndex2": {
+          "parent": "mixamorig:RightHandIndex1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.26950288,
+            -0.00986823,
+            0.78649837
+          ],
+          "roll": 1.2366823
+        },
+        "mixamorig:RightHandIndex3": {
+          "parent": "mixamorig:RightHandIndex2",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.26536322,
+            -0.01108211,
+            0.77212936
+          ],
+          "roll": 1.13430059
+        },
+        "mixamorig:RightHandIndex4": {
+          "parent": "mixamorig:RightHandIndex3",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.26360059,
+            -0.01159895,
+            0.76683551
+          ],
+          "roll": 1.08064842
+        },
+        "link.mixamorig:RightHandRing1": {
+          "parent": "mixamorig:RightHand",
+          "connected": true,
+          "deform": false,
+          "tail": [
+            -0.28562176,
+            0.04266268,
+            0.84246182
+          ],
+          "roll": 3e-08
+        },
+        "mixamorig:RightHandRing1": {
+          "parent": "link.mixamorig:RightHandRing1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.28331548,
+            0.04198642,
+            0.81137192
+          ],
+          "roll": 1.38389158
+        },
+        "mixamorig:RightHandRing2": {
+          "parent": "mixamorig:RightHandRing1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.27879143,
+            0.04065984,
+            0.78895825
+          ],
+          "roll": 1.23668385
+        },
+        "mixamorig:RightHandRing3": {
+          "parent": "mixamorig:RightHandRing2",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.27483371,
+            0.03949932,
+            0.77522087
+          ],
+          "roll": 1.13429785
+        },
+        "mixamorig:RightHandRing4": {
+          "parent": "mixamorig:RightHandRing3",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.27314857,
+            0.0390052,
+            0.77015972
+          ],
+          "roll": 1.08064985
+        },
+        "link.mixamorig:RightHandPinky1": {
+          "parent": "mixamorig:RightHand",
+          "connected": true,
+          "deform": false,
+          "tail": [
+            -0.28439838,
+            0.06558813,
+            0.84246182
+          ],
+          "roll": 2e-08
+        },
+        "mixamorig:RightHandPinky1": {
+          "parent": "link.mixamorig:RightHandPinky1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.28256923,
+            0.06505178,
+            0.81780428
+          ],
+          "roll": 1.38389039
+        },
+        "mixamorig:RightHandPinky2": {
+          "parent": "mixamorig:RightHandPinky1",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.27898124,
+            0.06399968,
+            0.80002797
+          ],
+          "roll": 1.23668623
+        },
+        "mixamorig:RightHandPinky3": {
+          "parent": "mixamorig:RightHandPinky2",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.27584234,
+            0.06307926,
+            0.78913277
+          ],
+          "roll": 1.13429689
+        },
+        "mixamorig:RightHandPinky4": {
+          "parent": "mixamorig:RightHandPinky3",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.27450585,
+            0.06268737,
+            0.78511876
+          ],
+          "roll": 1.080652
+        },
+        "link.mixamorig:LeftUpLeg": {
+          "parent": "mixamorig:Hips",
+          "connected": true,
+          "deform": false,
+          "tail": [
+            0.09650596,
+            0.00937158,
+            0.94999999
+          ],
+          "roll": 1e-08
+        },
+        "mixamorig:LeftUpLeg": {
+          "parent": "link.mixamorig:LeftUpLeg",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.136674,
+            -0.00371405,
+            0.56999999
+          ],
+          "roll": -3e-08
+        },
+        "mixamorig:LeftLeg": {
+          "parent": "mixamorig:LeftUpLeg",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.17475402,
+            0.04652898,
+            0.13679999
+          ],
+          "roll": -4e-08
+        },
+        "mixamorig:LeftFoot": {
+          "parent": "mixamorig:LeftLeg",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.19026083,
+            -0.09515473,
+            0.0285
+          ],
+          "roll": -1.9e-07
+        },
+        "mixamorig:LeftToeBase": {
+          "parent": "mixamorig:LeftFoot",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.19026083,
+            -0.13953501,
+            0.0209
+          ],
+          "roll": -3.26e-06
+        },
+        "mixamorig:LeftToe_End": {
+          "parent": "mixamorig:LeftToeBase",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            0.19026083,
+            -0.14486064,
+            0.019988
+          ],
+          "roll": -1.3e-07
+        },
+        "link.mixamorig:RightUpLeg": {
+          "parent": "mixamorig:Hips",
+          "connected": true,
+          "deform": false,
+          "tail": [
+            -0.09655385,
+            0.01447361,
+            0.95000005
+          ],
+          "roll": -1.3e-07
+        },
+        "mixamorig:RightUpLeg": {
+          "parent": "link.mixamorig:RightUpLeg",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.13068618,
+            -0.00352523,
+            0.56999993
+          ],
+          "roll": -1e-08
+        },
+        "mixamorig:RightLeg": {
+          "parent": "mixamorig:RightUpLeg",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.17460385,
+            0.04561013,
+            0.13679999
+          ],
+          "roll": 1.2e-07
+        },
+        "mixamorig:RightFoot": {
+          "parent": "mixamorig:RightLeg",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.19108137,
+            -0.09456569,
+            0.0285
+          ],
+          "roll": 2.8e-07
+        },
+        "mixamorig:RightToeBase": {
+          "parent": "mixamorig:RightFoot",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.19108137,
+            -0.13877639,
+            0.0209
+          ],
+          "roll": 1.7e-06
+        },
+        "mixamorig:RightToe_End": {
+          "parent": "mixamorig:RightToeBase",
+          "connected": true,
+          "deform": true,
+          "tail": [
+            -0.19108137,
+            -0.14408168,
+            0.019988
+          ],
+          "roll": 2e-07
+        }
+      },
+      "height_m": 1.9
+    },
+    "reference_image": "/mnt/HDD/Animation Workflow/Asset Library/images/female-character-sheet/female-character-sheet.png"
+  }
+}

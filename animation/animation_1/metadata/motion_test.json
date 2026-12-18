@@ -1,0 +1,29 @@
+{
+  "name": "Character animation comparison",
+  "blend_file": "motion_test.blend",
+  "script": "motion_test.bpy",
+  "fps": 30,
+  "idle_frames": 60,
+  "walk_cycles": 4,
+  "blend_frames": 10,
+  "clips": {
+    "idle": "/mnt/HDD/Animation Workflow/Asset Library/actions/idle/idle.fbx",
+    "walk": "/mnt/HDD/Animation Workflow/Asset Library/actions/walk/walk.fbx"
+  },
+  "characters": [
+    "hunyuan-female-rig",
+    "hunyuan-male-rig",
+    "cel-shaded-female-rig",
+    "cel-shaded-male-rig"
+  ],
+  "references": "references",
+  "known_issues": [
+    "Colors need correction against the supplied reference.",
+    "Hip and trouser stretching remains in some poses."
+  ],
+  "next_session": [
+    "Review building each character asset by asset.",
+    "Agree the palette before changing the materials."
+  ],
+  "asset_references": "references/assets.json"
+}

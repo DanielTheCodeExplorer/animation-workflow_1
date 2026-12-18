@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "asset_id": "idle",
+  "name": "X-Bot idle",
+  "description": "Mixamo standing idle",
+  "model_file": "/mnt/HDD/Animation Workflow/Asset Library/actions/idle/idle.fbx",
+  "format": "FBX",
+  "rig": {
+    "has_skeleton": true,
+    "bones": 65,
+    "has_animations": true
+  },
+  "animation": {
+    "fps": 30,
+    "start": 1,
+    "end": 299
+  },
+  "source_directory": "/mnt/HDD/Animation Workflow/Blender/Animations/Mixamo animations/",
+  "original_filename": "him_idle.fbx",
+  "preview": {
+    "type": "skeleton render"
+  },
+  "limitations": [
+    "Animations need retargeting when rest poses or proportions differ."
+  ]
+}

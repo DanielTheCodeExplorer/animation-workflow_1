@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "asset_id": "hunyuan_female_wrist_wrap",
+  "name": "Wrist Wrap",
+  "description": "One wrist wrap. Duplicate and fit for the other wrist.",
+  "model_file": "/mnt/HDD/Animation Workflow/Asset Library/parts/hunyuan_female_wrist_wrap/wrist_wrap.glb",
+  "preview_file": "part.png",
+  "format": "glTF 2.0 binary",
+  "tags": [
+    "hunyuan3d",
+    "generated",
+    "unrigged",
+    "untextured"
+  ],
+  "generation": {
+    "model": "Hunyuan3D-2.1",
+    "reference_image": "/mnt/HDD/Animation Workflow/Asset Library/images/female-components/female-components.png",
+    "reference_sha256": "151c003e5039b2c330de121ba7b289c818140e85edab8d96be4f310890570052",
+    "crop_pixels": [
+      427,
+      805,
+      800,
+      1258
+    ],
+    "steps": 40,
+    "resolution": 256,
+    "seed": 42,
+    "background": "auto",
+    "alpha_threshold": 128,
+    "component_reference": "AI-generated component sheet based on the original female reference"
+  },
+  "geometry": {
+    "vertices": 374672,
+    "triangles": 749340,
+    "watertight": true,
+    "extents_gltf_xyz": [
+      1.9876673221588135,
+      1.1664696335792542,
+      1.987004578113556
+    ],
+    "coordinate_system": "glTF Y-up, converted to Z-up by the Blender importer",
+    "scale": "Normalized model. Set the intended physical size when importing."
+  },
+  "rig": {
+    "has_skeleton": false,
+    "has_animations": false
+  },
+  "materials": {
+    "textured": false
+  },
+  "preview": {
+    "type": "neutral clay render",
+    "changes_model_materials": false
+  },
+  "limitations": [
+    "Generated face, fingers and hidden surfaces may need modeling corrections.",
+    "Garment openings and inner surfaces may require manual modeling. This is a generated solid mesh, not a simulated garment."
+  ],
+  "license": "Not recorded. Check the source image rights and Hunyuan license for intended use.",
+  "component_type": "wrist_wrap",
+  "assembly": {
+    "target_character": "hunyuan_female",
+    "status": "unassembled",
+    "scale": "Normalized independently. Scale and fit each part manually in Blender."
+  },
+  "reference_image": "/mnt/HDD/Animation Workflow/Asset Library/images/female-components/female-components.png",
+  "type": "part",
+  "default_settings": {
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "previous_model_files": [
+    "/home/daniel101/Projects/animation-workflow-1/assets/not_rigged characters/hunyuan_female/parts/wrist_wrap/wrist_wrap.glb"
+  ]
+}

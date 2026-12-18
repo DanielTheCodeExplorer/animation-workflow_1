@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "asset_id": "hunyuan_female_trousers",
+  "name": "Trousers",
+  "description": "Separate loose gold trousers. Inspect waist and ankle openings before fitting.",
+  "model_file": "/mnt/HDD/Animation Workflow/Asset Library/parts/hunyuan_female_trousers/trousers.glb",
+  "preview_file": "part.png",
+  "format": "glTF 2.0 binary",
+  "tags": [
+    "hunyuan3d",
+    "generated",
+    "unrigged",
+    "untextured"
+  ],
+  "generation": {
+    "model": "Hunyuan3D-2.1",
+    "reference_image": "/mnt/HDD/Animation Workflow/Asset Library/images/female-components/female-components.png",
+    "reference_sha256": "151c003e5039b2c330de121ba7b289c818140e85edab8d96be4f310890570052",
+    "crop_pixels": [
+      831,
+      22,
+      1212,
+      780
+    ],
+    "steps": 40,
+    "resolution": 256,
+    "seed": 42,
+    "background": "auto",
+    "alpha_threshold": 128,
+    "component_reference": "AI-generated component sheet based on the original female reference"
+  },
+  "geometry": {
+    "vertices": 92447,
+    "triangles": 184890,
+    "watertight": false,
+    "extents_gltf_xyz": [
+      0.9410811364650726,
+      1.987486720085144,
+      0.48986417055130005
+    ],
+    "coordinate_system": "glTF Y-up, converted to Z-up by the Blender importer",
+    "scale": "Normalized model. Set the intended physical size when importing."
+  },
+  "rig": {
+    "has_skeleton": false,
+    "has_animations": false
+  },
+  "materials": {
+    "textured": false
+  },
+  "preview": {
+    "type": "neutral clay render",
+    "changes_model_materials": false
+  },
+  "limitations": [
+    "Generated face, fingers and hidden surfaces may need modeling corrections.",
+    "Garment openings and inner surfaces may require manual modeling. This is a generated solid mesh, not a simulated garment.",
+    "The generated waistband is capped. Open and hollow it manually before dressing the body."
+  ],
+  "license": "Not recorded. Check the source image rights and Hunyuan license for intended use.",
+  "component_type": "trousers",
+  "assembly": {
+    "target_character": "hunyuan_female",
+    "status": "unassembled",
+    "scale": "Normalized independently. Scale and fit each part manually in Blender."
+  },
+  "reference_image": "/mnt/HDD/Animation Workflow/Asset Library/images/female-components/female-components.png",
+  "type": "part",
+  "default_settings": {
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "previous_model_files": [
+    "/home/daniel101/Projects/animation-workflow-1/assets/not_rigged characters/hunyuan_female/parts/trousers/trousers.glb"
+  ]
+}

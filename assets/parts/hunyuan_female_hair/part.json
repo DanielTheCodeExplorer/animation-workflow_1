@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "asset_id": "hunyuan_female_hair",
+  "name": "Hair",
+  "description": "Separate short rounded afro hair. Fit its inner surface to the head in Blender.",
+  "model_file": "/mnt/HDD/Animation Workflow/Asset Library/parts/hunyuan_female_hair/hair.glb",
+  "preview_file": "part.png",
+  "format": "glTF 2.0 binary",
+  "tags": [
+    "hunyuan3d",
+    "generated",
+    "unrigged",
+    "untextured"
+  ],
+  "generation": {
+    "model": "Hunyuan3D-2.1",
+    "reference_image": "/mnt/HDD/Animation Workflow/Asset Library/images/female-components/female-components.png",
+    "reference_sha256": "151c003e5039b2c330de121ba7b289c818140e85edab8d96be4f310890570052",
+    "crop_pixels": [
+      17,
+      803,
+      401,
+      1258
+    ],
+    "steps": 40,
+    "resolution": 256,
+    "seed": 42,
+    "background": "auto",
+    "alpha_threshold": 128,
+    "component_reference": "AI-generated component sheet based on the original female reference"
+  },
+  "geometry": {
+    "vertices": 119640,
+    "triangles": 239276,
+    "watertight": true,
+    "extents_gltf_xyz": [
+      1.9877246022224426,
+      1.8208141922950745,
+      0.728772759437561
+    ],
+    "coordinate_system": "glTF Y-up, converted to Z-up by the Blender importer",
+    "scale": "Normalized model. Set the intended physical size when importing."
+  },
+  "rig": {
+    "has_skeleton": false,
+    "has_animations": false
+  },
+  "materials": {
+    "textured": false
+  },
+  "preview": {
+    "type": "neutral clay render",
+    "changes_model_materials": false
+  },
+  "limitations": [
+    "Generated face, fingers and hidden surfaces may need modeling corrections.",
+    "Garment openings and inner surfaces may require manual modeling. This is a generated solid mesh, not a simulated garment."
+  ],
+  "license": "Not recorded. Check the source image rights and Hunyuan license for intended use.",
+  "component_type": "hair",
+  "assembly": {
+    "target_character": "hunyuan_female",
+    "status": "unassembled",
+    "scale": "Normalized independently. Scale and fit each part manually in Blender."
+  },
+  "hair_fits": {
+    "female_body": {
+      "style": "rounded",
+      "head_group": "",
+      "roots_group": "",
+      "width": 1.0,
+      "depth": 1.0,
+      "height": 1.0,
+      "offset_x": 0.0,
+      "offset_y": 0.0,
+      "offset_z": 0.0,
+      "volume": 0.33,
+      "hairline": 0.32,
+      "nape": 0.79,
+      "clearance": 0.005,
+      "curl": 0.15,
+      "hollow": false
+    }
+  },
+  "reference_image": "/mnt/HDD/Animation Workflow/Asset Library/images/female-components/female-components.png",
+  "type": "part",
+  "default_settings": {
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "previous_model_files": [
+    "/home/daniel101/Projects/animation-workflow-1/assets/not_rigged characters/hunyuan_female/parts/hair/hair.glb"
+  ]
+}

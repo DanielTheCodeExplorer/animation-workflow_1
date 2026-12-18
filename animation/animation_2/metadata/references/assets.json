@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "path_base": "Absolute paths identify HDD files. Relative paths are relative to this JSON.",
+  "assets": {
+    "hunyuan_female": {
+      "type": "character",
+      "metadata": "../../../../assets/characters/hunyuan_female/character.json",
+      "model_file": "/mnt/HDD/Animation Workflow/Asset Library/characters/hunyuan_female/hunyuan-female-assembled.blend",
+      "preview_file": "../../../../assets/characters/hunyuan_female/character.png",
+      "scene_objects": [
+        "female_body rig",
+        "female_trousers fitted",
+        "female_wrap_top fitted",
+        "female_hair fitted",
+        "female_body"
+      ]
+    }
+  }
+}

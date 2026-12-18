@@ -1,0 +1,15 @@
+{
+  "name": "Hunyuan Female",
+  "blend_file": "animation_2.blend",
+  "script": "animation_2.bpy",
+  "base_scene": "../../../scenes/base_scene/base_scene.blend",
+  "references": "references",
+  "description": "Library character in the base scene. Pose and animate the local rig here.",
+  "asset_references": "references/assets.json",
+  "character": "hunyuan_female",
+  "location": [
+    -2.5,
+    0,
+    0
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "asset_id": "reference_male-character-sheet",
+  "name": "Male Character Sheet",
+  "type": "image",
+  "image_file": "/mnt/HDD/Animation Workflow/Asset Library/images/male-character-sheet/male-character-sheet.png",
+  "preview_file": "part.png",
+  "description": "Character reference image",
+  "default_settings": {
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ]
+  }
+}

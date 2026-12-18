@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "path_base": "Absolute paths identify HDD files. Relative paths are relative to this JSON.",
+  "assets": {
+    "hunyuan_female_rigged": {
+      "type": "model",
+      "metadata": "../../../../assets/characters/hunyuan_female_original/character.json",
+      "model_file": "/mnt/HDD/Animation Workflow/Asset Library/characters/hunyuan_female/hunyuan-female.blend",
+      "preview_file": "../../../../assets/characters/hunyuan_female_original/character.png",
+      "scene_objects": [
+        "hunyuan-female-rig"
+      ]
+    },
+    "hunyuan_male_rigged": {
+      "type": "model",
+      "metadata": "../../../../assets/characters/hunyuan_male/character.json",
+      "model_file": "/mnt/HDD/Animation Workflow/Asset Library/characters/hunyuan_male/hunyuan-male.blend",
+      "preview_file": "../../../../assets/characters/hunyuan_male/character.png",
+      "scene_objects": [
+        "hunyuan-male-rig"
+      ]
+    },
+    "cel_shaded_female": {
+      "type": "model",
+      "metadata": "../../../../assets/characters/cel_shaded_female/character.json",
+      "model_file": "/mnt/HDD/Animation Workflow/Asset Library/characters/cel_shaded_female/cel-shaded-female.blend",
+      "preview_file": "../../../../assets/characters/cel_shaded_female/character.png",
+      "scene_objects": [
+        "cel-shaded-female-rig"
+      ]
+    },
+    "cel_shaded_male": {
+      "type": "model",
+      "metadata": "../../../../assets/characters/cel_shaded_male/character.json",
+      "model_file": "/mnt/HDD/Animation Workflow/Asset Library/characters/cel_shaded_male/cel-shaded-male.blend",
+      "preview_file": "../../../../assets/characters/cel_shaded_male/character.png",
+      "scene_objects": [
+        "cel-shaded-male-rig"
+      ]
+    },
+    "idle": {
+      "type": "model",
+      "metadata": "../../../../assets/actions/idle/xbot_idle.json",
+      "model_file": "/mnt/HDD/Animation Workflow/Asset Library/actions/idle/idle.fbx"
+    },
+    "walk": {
+      "type": "model",
+      "metadata": "../../../../assets/actions/walk/xbot_walk.json",
+      "model_file": "/mnt/HDD/Animation Workflow/Asset Library/actions/walk/walk.fbx"
+    },
+    "female-character-sheet": {
+      "type": "image",
+      "metadata": "../../../../assets/parts/reference_female-character-sheet/part.json",
+      "image_file": "/mnt/HDD/Animation Workflow/Asset Library/images/female-character-sheet/female-character-sheet.png",
+      "preview_file": "/mnt/HDD/Animation Workflow/Asset Library/images/female-character-sheet/female-character-sheet.png"
+    },
+    "male-character-sheet": {
+      "type": "image",
+      "metadata": "../../../../assets/parts/reference_male-character-sheet/part.json",
+      "image_file": "/mnt/HDD/Animation Workflow/Asset Library/images/male-character-sheet/male-character-sheet.png",
+      "preview_file": "/mnt/HDD/Animation Workflow/Asset Library/images/male-character-sheet/male-character-sheet.png"
+    },
+    "motion_preview": {
+      "type": "image",
+      "metadata": "../../../../assets/parts/reference_motion_preview/part.json",
+      "image_file": "/mnt/HDD/Animation Workflow/Asset Library/images/motion_preview/motion_preview.png",
+      "preview_file": "/mnt/HDD/Animation Workflow/Asset Library/images/motion_preview/motion_preview.png"
+    },
+    "hunyuan_shape_preview": {
+      "type": "image",
+      "metadata": "../../../../assets/parts/reference_hunyuan_shape_preview/part.json",
+      "image_file": "/mnt/HDD/Animation Workflow/Asset Library/images/hunyuan_shape_preview/hunyuan_shape_preview.png",
+      "preview_file": "/mnt/HDD/Animation Workflow/Asset Library/images/hunyuan_shape_preview/hunyuan_shape_preview.png"
+    }
+  }
+}
